@@ -1,6 +1,6 @@
 {
   "faction": "LEAGUES OF VOTANN",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ARMOURED TRAILBLAZERS",
@@ -152,11 +152,11 @@
         },
         {
           "name": "Graviton Vault",
-          "points": 5
+          "points": 10
         },
         {
           "name": "Mantle of Elders",
-          "points": 10
+          "points": 15
         }
       ]
     },
@@ -262,7 +262,7 @@
         },
         {
           "name": "Writ of Acquisition",
-          "points": 10
+          "points": 20
         }
       ]
     }
@@ -688,7 +688,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 65
+              "points": 75
             }
           ]
         }
@@ -813,7 +813,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100
+              "points": 80
             }
           ]
         }

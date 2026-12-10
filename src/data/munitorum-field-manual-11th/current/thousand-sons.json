@@ -1,6 +1,6 @@
 {
   "faction": "THOUSAND SONS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "CHANGEHOST OF DECEIT",
@@ -14,7 +14,7 @@
       "enhancements": [
         {
           "name": "Diabolic Savant",
-          "points": 20
+          "points": 15
         },
         {
           "name": "Duplicitous Malediction",
@@ -34,8 +34,8 @@
       "name": "GRAND COVEN",
       "dp": 3,
       "role": {
-        "name": "DISRUPTION",
-        "color": "#1A3A5C"
+        "name": "PRIORITY ASSETS",
+        "color": "#B8860A"
       },
       "leader": null,
       "tags": [],
@@ -50,7 +50,7 @@
         },
         {
           "name": "Lord of Forbidden Lore",
-          "points": 20
+          "points": 15
         },
         {
           "name": "Umbralefic Crystal",
@@ -60,7 +60,7 @@
     },
     {
       "name": "HEXWARP THRALLBAND",
-      "dp": 3,
+      "dp": 2,
       "role": {
         "name": "TAKE AND HOLD",
         "color": "#2E6B3E"
@@ -90,15 +90,17 @@
       "name": "RITUAL OF REGENERATION",
       "dp": 1,
       "role": {
-        "name": "TAKE AND HOLD",
-        "color": "#2E6B3E"
+        "name": "PRIORITY ASSETS",
+        "color": "#B8860A"
       },
       "leader": null,
-      "tags": [],
+      "tags": [
+        "UNIQUE: RUBRICAE"
+      ],
       "enhancements": [
         {
           "name": "Curse of Life",
-          "points": 20
+          "points": 30
         },
         {
           "name": "Eruption of Vitality",
@@ -108,13 +110,15 @@
     },
     {
       "name": "RUBRICAE PHALANX",
-      "dp": 3,
+      "dp": 2,
       "role": {
         "name": "TAKE AND HOLD",
         "color": "#2E6B3E"
       },
       "leader": null,
-      "tags": [],
+      "tags": [
+        "UNIQUE: RUBRICAE"
+      ],
       "enhancements": [
         {
           "name": "Arcane Thralls",
@@ -130,7 +134,7 @@
         },
         {
           "name": "Stave Abominus",
-          "points": 20
+          "points": 15
         }
       ]
     },
@@ -162,9 +166,7 @@
         "color": "#008080"
       },
       "leader": null,
-      "tags": [
-        "UNIQUE: MUTANT"
-      ],
+      "tags": [],
       "enhancements": [
         {
           "name": "Thicket of Bladed Bone",
@@ -213,9 +215,7 @@
         "color": "#8B1B1B"
       },
       "leader": null,
-      "tags": [
-        "UNIQUE: MUTANT"
-      ],
+      "tags": [],
       "enhancements": [
         {
           "name": "Bray Lord",
@@ -258,7 +258,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 105
+              "points": 95
             }
           ]
         }
@@ -380,12 +380,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 185,
+              "points": 175,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 195
+              "points": 185
             }
           ]
         }
@@ -402,7 +402,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170
+              "points": 185
             }
           ]
         }
@@ -419,11 +419,11 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170,
-              "maxCount": 1
+              "points": 160,
+              "maxCount": 2
             },
             {
-              "minCount": 2,
+              "minCount": 3,
               "points": 180
             }
           ]
@@ -454,7 +454,7 @@
       "wargearOptions": [
         {
           "name": "Hades Lascannon",
-          "points": 15
+          "points": 10
         },
         {
           "name": "Heavy Reaper Autocannon",
@@ -500,7 +500,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95
+              "points": 85
             }
           ]
         }
@@ -545,7 +545,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 100
             }
           ]
         }
@@ -562,7 +562,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175
+              "points": 160
             }
           ]
         }
@@ -583,7 +583,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 105
+              "points": 100
             }
           ]
         }
@@ -600,7 +600,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 455
+              "points": 440
             }
           ]
         }
@@ -661,12 +661,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115,
+              "points": 105,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 125
+              "points": 115
             }
           ]
         },
@@ -676,12 +676,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 210,
+              "points": 190,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 220
+              "points": 200
             }
           ]
         }
@@ -698,12 +698,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 200,
+              "points": 190,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 240
+              "points": 230
             }
           ]
         },
@@ -776,12 +776,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 95,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 110
+              "points": 105
             }
           ]
         }
@@ -972,7 +972,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 305
+              "points": 285
             }
           ]
         }
@@ -989,12 +989,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 320,
+              "points": 310,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 340
+              "points": 330
             }
           ]
         }
@@ -1011,7 +1011,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 105
             }
           ]
         }

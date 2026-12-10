@@ -1,6 +1,6 @@
 {
   "faction": "ADEPTA SORORITAS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ARMY OF FAITH",
@@ -104,7 +104,7 @@
         },
         {
           "name": "Symphonic Payload",
-          "points": 10,
+          "points": 15,
           "nonCharacterOnly": true
         }
       ]
@@ -218,7 +218,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -289,7 +288,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -342,12 +340,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 165,
+              "points": 175,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 185
+              "points": 195
             }
           ]
         }
@@ -364,7 +362,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 115,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 125
             }
           ]
         }
@@ -432,7 +435,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -445,7 +447,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 40
+              "points": 30
             }
           ]
         }
@@ -459,7 +461,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD"
         ]
@@ -471,7 +472,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 45
+              "points": 35
             }
           ]
         }
@@ -488,12 +489,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 100,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 100
+              "points": 110
             }
           ]
         }
@@ -516,12 +517,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 215
+              "points": 220
             }
           ]
         }
@@ -535,7 +536,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -567,7 +567,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD"
         ]
@@ -579,7 +578,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 55
+              "points": 45
             }
           ]
         }
@@ -596,12 +595,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 110,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 115
+              "points": 125
             }
           ]
         }
@@ -624,7 +623,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135
+              "points": 155
             }
           ]
         }
@@ -637,7 +636,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -664,7 +662,6 @@
           "ARCO-FLAGELLANTS",
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "SANCTIFIERS",
           "SISTERS NOVITIATE SQUAD"
@@ -705,7 +702,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 140
             }
           ]
         }
@@ -726,7 +723,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 215
+              "points": 245
             }
           ]
         }
@@ -739,7 +736,6 @@
           "BATTLE SISTERS SQUAD",
           "CELESTIAN INSIDIANTS",
           "CELESTIAN SACRESANTS",
-          "CRUSADERS",
           "DOMINION SQUAD",
           "RETRIBUTOR SQUAD",
           "SISTERS NOVITIATE SQUAD"
@@ -770,12 +766,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 165,
+              "points": 185,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 175
+              "points": 195
             }
           ]
         }
@@ -783,7 +779,7 @@
       "wargearOptions": [
         {
           "name": "Multi-melta",
-          "points": 10
+          "points": 5
         }
       ]
     },
@@ -825,7 +821,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 70,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 80
             }
           ]
         },
@@ -835,7 +836,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140
+              "points": 150,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 160
             }
           ]
         }
@@ -885,7 +891,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135
+              "points": 125
             }
           ]
         }
@@ -973,12 +979,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 65,
+              "points": 75,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 75
+              "points": 85
             }
           ]
         }
@@ -988,8 +994,7 @@
       "name": "TRIUMPH OF SAINT KATHERINE",
       "leader": {
         "attachesTo": [
-          "BATTLE SISTERS SQUAD",
-          "CRUSADERS"
+          "BATTLE SISTERS SQUAD"
         ]
       },
       "support": null,
@@ -1000,7 +1005,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 245
+              "points": 260
             }
           ]
         }
@@ -1042,116 +1047,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "BATTLE SANCTUM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 170
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CELESTIAN SACRESANT AVELINE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 45
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CRUSADERS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        },
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DEATH CULT ASSASSINS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        },
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REPRESSOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

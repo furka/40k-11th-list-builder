@@ -1,6 +1,6 @@
 {
   "faction": "DRUKHARI",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "COVENITE COTERIE",
@@ -45,7 +45,7 @@
           "points": 20
         },
         {
-          "name": "Periapt of Torments",
+          "name": "Prelude Performer",
           "points": 20
         }
       ]
@@ -128,7 +128,7 @@
     },
     {
       "name": "REAPER’S WAGER",
-      "dp": 3,
+      "dp": 2,
       "role": {
         "name": "PRIORITY ASSETS",
         "color": "#B8860A"
@@ -237,7 +237,6 @@
       "name": "ARCHON",
       "leader": {
         "attachesTo": [
-          "COURT OF THE ARCHON",
           "HAND OF THE ARCHON",
           "INCUBI",
           "KABALITE WARRIORS"
@@ -299,7 +298,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 80
             }
           ]
         }
@@ -337,7 +336,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 110
             }
           ]
         }
@@ -428,7 +427,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 100
             }
           ]
         }
@@ -489,12 +488,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80,
+              "points": 75,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 90
+              "points": 85
             }
           ]
         },
@@ -504,12 +503,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 170
+              "points": 160
             }
           ]
         }
@@ -571,7 +570,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170
+              "points": 155
             }
           ]
         }
@@ -657,12 +656,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
+              "points": 70,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 85
+              "points": 80
             }
           ]
         }
@@ -765,7 +764,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 245
+              "points": 225
             }
           ]
         }
@@ -824,146 +823,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "BEASTMASTER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "7 models",
-          "models": 7,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 135
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "COURT OF THE ARCHON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GROTESQUES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 170
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RAVEN STRIKE FIGHTER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 170
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REAPER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 115
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TANTALUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 230
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "URIEN RAKARTH",
-      "leader": {
-        "attachesTo": [
-          "WRACKS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "faction": "GREY KNIGHTS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ARGENT ASSAULT",
@@ -296,7 +296,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 60
             }
           ]
         }
@@ -318,12 +318,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95,
+              "points": 85,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 105
+              "points": 95
             }
           ]
         }
@@ -496,7 +496,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 120
             }
           ]
         }
@@ -638,12 +638,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 205,
+              "points": 195,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 220
+              "points": 210
             }
           ]
         }
@@ -696,12 +696,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 385,
+              "points": 370,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 425
+              "points": 410
             }
           ]
         },
@@ -711,12 +711,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 490,
+              "points": 460,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 530
+              "points": 500
             }
           ]
         }
@@ -819,12 +819,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
+              "points": 80,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 85
+              "points": 90
             }
           ]
         }
@@ -841,12 +841,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70,
+              "points": 75,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 80
+              "points": 85
             }
           ]
         }
@@ -962,106 +962,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "BROTHER-CAPTAIN STERN",
-      "leader": {
-        "attachesTo": [
-          "BROTHERHOOD TERMINATOR SQUAD",
-          "PALADIN SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GREY KNIGHTS DREADNOUGHT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GREY KNIGHTS RELIC RAZORBACK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KALDOR DRAIGO",
-      "leader": {
-        "attachesTo": [
-          "BROTHERHOOD TERMINATOR SQUAD",
-          "PALADIN SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 125
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SERVITORS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 60
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

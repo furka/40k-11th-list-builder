@@ -1,6 +1,6 @@
 {
   "faction": "WORLD EATERS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "BERZERKER WARBAND",
@@ -227,7 +227,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 330
+              "points": 350
             }
           ]
         }
@@ -310,12 +310,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
+              "points": 80,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 85
+              "points": 90
             }
           ]
         }
@@ -386,7 +386,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 200
+              "points": 180
             }
           ]
         }
@@ -433,7 +433,7 @@
       "wargearOptions": [
         {
           "name": "Hades Lascannon",
-          "points": 15
+          "points": 10
         },
         {
           "name": "Heavy Reaper Autocannon",
@@ -489,12 +489,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130,
+              "points": 135,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 145
+              "points": 150
             }
           ]
         },
@@ -504,12 +504,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 260,
+              "points": 270,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 275
+              "points": 285
             }
           ]
         }
@@ -526,12 +526,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 155
+              "points": 165
             }
           ]
         }
@@ -588,7 +588,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175
+              "points": 155
             }
           ]
         }
@@ -653,7 +653,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170
+              "points": 180
             }
           ]
         },
@@ -663,7 +663,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 330
+              "points": 340
             }
           ]
         }
@@ -731,7 +731,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95
+              "points": 105
             }
           ]
         }
@@ -867,12 +867,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 320,
+              "points": 310,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 335
+              "points": 325
             }
           ]
         }

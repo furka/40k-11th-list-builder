@@ -1,6 +1,6 @@
 {
   "faction": "T’AU EMPIRE",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ADVANCED ACQUISITION CADRE",
@@ -303,7 +303,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 50
+              "points": 40
             }
           ]
         }
@@ -313,7 +313,6 @@
       "name": "COMMANDER FARSIGHT",
       "leader": {
         "attachesTo": [
-          "CRISIS BATTLESUITS",
           "CRISIS FIREKNIFE BATTLESUITS",
           "CRISIS STARSCYTHE BATTLESUITS",
           "CRISIS SUNFORGE BATTLESUITS"
@@ -337,7 +336,6 @@
       "name": "COMMANDER IN COLDSTAR BATTLESUIT",
       "leader": {
         "attachesTo": [
-          "CRISIS BATTLESUITS",
           "CRISIS FIREKNIFE BATTLESUITS",
           "CRISIS STARSCYTHE BATTLESUITS",
           "CRISIS SUNFORGE BATTLESUITS"
@@ -361,7 +359,6 @@
       "name": "COMMANDER IN ENFORCER BATTLESUIT",
       "leader": {
         "attachesTo": [
-          "CRISIS BATTLESUITS",
           "CRISIS FIREKNIFE BATTLESUITS",
           "CRISIS STARSCYTHE BATTLESUITS",
           "CRISIS SUNFORGE BATTLESUITS"
@@ -535,7 +532,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 50
+              "points": 40
             }
           ]
         }
@@ -966,12 +963,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 220
+              "points": 210
             }
           ]
         }
@@ -1033,12 +1030,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 375,
+              "points": 360,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 400
+              "points": 385
             }
           ]
         }
@@ -1055,7 +1052,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 65
             }
           ]
         }
@@ -1111,7 +1108,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 240
+              "points": 250
             }
           ]
         }
@@ -1226,396 +1223,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "AUN’SHI",
-      "leader": {
-        "attachesTo": [
-          "BREACHER TEAM",
-          "KROOT CARNIVORES",
-          "KROOT FARSTALKERS",
-          "STRIKE TEAM"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "AUN’VA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "BARRACUDA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 220
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "COMMANDER IN CRISIS BATTLESUIT",
-      "leader": {
-        "attachesTo": [
-          "CRISIS BATTLESUITS",
-          "CRISIS FIREKNIFE BATTLESUITS",
-          "CRISIS STARSCYTHE BATTLESUITS",
-          "CRISIS SUNFORGE BATTLESUITS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CRISIS BATTLESUITS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 400
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DRONE SENTRY TURRET",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GREAT KNARLOC",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 100
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HEAVY GUN DRONES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 45
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KNARLOC RIDERS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "LONGSTRIKE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 140
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ORCA DROPSHIP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 275
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "R’VARNA BATTLESUIT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REMORA STEALTH DRONES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REMOTE SENSOR TOWER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SHAS’O R’ALAI",
-      "leader": {
-        "attachesTo": [
-          "XV9 HAZARD BATTLESUITS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TETRAS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TX42 PIRANHA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 60
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "XV9 HAZARD BATTLESUITS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "Y’VAHRA BATTLESUIT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 210
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

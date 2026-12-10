@@ -1,6 +1,6 @@
 {
   "faction": "ADEPTUS CUSTODES",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "AQUILAN SHIELD",
@@ -44,7 +44,7 @@
         },
         {
           "name": "Superior Creation",
-          "points": 30
+          "points": 35
         }
       ]
     },
@@ -217,7 +217,7 @@
       "enhancements": [
         {
           "name": "Augury Uplink (one per army)",
-          "points": 30,
+          "points": 40,
           "nonCharacterOnly": true
         },
         {
@@ -342,12 +342,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 285,
+              "points": 270,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 315
+              "points": 300
             }
           ]
         }
@@ -364,12 +364,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 275,
+              "points": 260,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 305
+              "points": 290
             }
           ]
         }
@@ -414,12 +414,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175,
+              "points": 165,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 195
+              "points": 185
             }
           ]
         }
@@ -502,12 +502,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 220,
+              "points": 230,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 250
+              "points": 260
             }
           ]
         }
@@ -524,12 +524,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 225,
+              "points": 210,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 245
+              "points": 230
             }
           ]
         }
@@ -546,12 +546,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 240,
+              "points": 230,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 270
+              "points": 260
             }
           ]
         }
@@ -568,12 +568,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 200,
-              "maxCount": 1
+              "points": 190,
+              "maxCount": 2
             },
             {
-              "minCount": 2,
-              "points": 230
+              "minCount": 3,
+              "points": 220
             }
           ]
         },
@@ -583,12 +583,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 295,
-              "maxCount": 1
+              "points": 285,
+              "maxCount": 2
             },
             {
-              "minCount": 2,
-              "points": 325
+              "minCount": 3,
+              "points": 315
             }
           ]
         }
@@ -605,11 +605,11 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 260,
-              "maxCount": 1
+              "points": 250,
+              "maxCount": 2
             },
             {
-              "minCount": 2,
+              "minCount": 3,
               "points": 280
             }
           ]
@@ -649,6 +649,11 @@
           "tiers": [
             {
               "minCount": 1,
+              "points": 125,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
               "points": 135
             }
           ]
@@ -666,12 +671,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 240,
+              "points": 230,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 270
+              "points": 260
             }
           ]
         }
@@ -710,7 +715,7 @@
       "wargearOptions": [
         {
           "name": "Praesidium Shield",
-          "points": 25
+          "points": 35
         }
       ]
     },
@@ -731,12 +736,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 185,
+              "points": 175,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 205
+              "points": 195
             }
           ]
         }
@@ -780,12 +785,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 280,
-              "maxCount": 1
+              "points": 290,
+              "maxCount": 2
             },
             {
-              "minCount": 2,
-              "points": 310
+              "minCount": 3,
+              "points": 320
             }
           ]
         }
@@ -814,7 +819,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 265
+              "points": 280
             }
           ]
         }
@@ -831,12 +836,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 255,
+              "points": 230,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 280
+              "points": 255
             }
           ]
         }
@@ -876,10 +881,10 @@
             {
               "minCount": 1,
               "points": 220,
-              "maxCount": 1
+              "maxCount": 2
             },
             {
-              "minCount": 2,
+              "minCount": 3,
               "points": 240
             }
           ]
@@ -891,10 +896,10 @@
             {
               "minCount": 1,
               "points": 330,
-              "maxCount": 1
+              "maxCount": 2
             },
             {
-              "minCount": 2,
+              "minCount": 3,
               "points": 350
             }
           ]
@@ -1086,147 +1091,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "ALEYA",
-      "leader": {
-        "attachesTo": [
-          "PROSECUTOR SQUAD",
-          "VIGILATOR SQUAD",
-          "WITCHSEEKER SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 215
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SAGITTARUM CUSTODIANS SODALITY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 185
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VALERIAN",
-      "leader": {
-        "attachesTo": [
-          "CUSTODIAN GUARD SODALITY",
-          "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
-          "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
-          "CUSTODIAN WARDENS",
-          "SAGITTARUM CUSTODIANS SODALITY",
-          "SENTINEL GUARD SODALITY"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VENERABLE CONTEMPTOR DREADNOUGHT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 220
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VENERABLE LAND RAIDER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 230
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

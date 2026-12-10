@@ -1,6 +1,6 @@
 {
   "faction": "IMPERIAL AGENTS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "IMPERIALIS FLEET",
@@ -184,7 +184,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 90,
               "alliedPoints": 100
             }
           ]
@@ -220,7 +220,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85,
+              "points": 75,
               "alliedPoints": 85
             }
           ]
@@ -267,7 +267,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 90,
               "alliedPoints": 110
             }
           ]
@@ -285,7 +285,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 80,
               "alliedPoints": 85
             }
           ]
@@ -327,7 +327,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 80,
               "alliedPoints": 90
             }
           ]
@@ -648,14 +648,14 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 100,
               "maxCount": 3,
-              "alliedPoints": 105
+              "alliedPoints": 115
             },
             {
               "minCount": 4,
-              "points": 100,
-              "alliedPoints": 115
+              "points": 110,
+              "alliedPoints": 125
             }
           ]
         }
@@ -678,7 +678,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 90,
               "alliedPoints": 110
             }
           ]
@@ -714,7 +714,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85,
+              "points": 75,
               "alliedPoints": 85
             }
           ]
@@ -732,7 +732,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110,
+              "points": 100,
               "alliedPoints": 125
             }
           ]
@@ -762,12 +762,7 @@
       "leader": {
         "attachesTo": [
           "AQUILA KILL TEAM",
-          "DEATHWATCH KILL TEAM",
-          "DEATHWATCH TERMINATOR SQUAD",
-          "FORTIS KILL TEAM",
-          "INDOMITOR KILL TEAM",
-          "PROTEUS KILL TEAM",
-          "SPECTRUS KILL TEAM"
+          "DEATHWATCH KILL TEAM"
         ]
       },
       "support": null,
@@ -790,12 +785,7 @@
       "leader": {
         "attachesTo": [
           "AQUILA KILL TEAM",
-          "DEATHWATCH KILL TEAM",
-          "DEATHWATCH TERMINATOR SQUAD",
-          "FORTIS KILL TEAM",
-          "INDOMITOR KILL TEAM",
-          "PROTEUS KILL TEAM",
-          "SPECTRUS KILL TEAM"
+          "DEATHWATCH KILL TEAM"
         ]
       },
       "support": null,
@@ -812,446 +802,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "DAEMONHOST",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DAMNED LEGIONNAIRES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DEATHWATCH TERMINATOR SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 210
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 420
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "FORTIS KILL TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 100
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "INDOMITOR KILL TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 240
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "INQUISITOR EISENHORN",
-      "leader": {
-        "attachesTo": [
-          "DAEMONHOST",
-          "DEATHWATCH KILL TEAM",
-          "DEATHWATCH TERMINATOR SQUAD",
-          "EXACTION SQUAD",
-          "FORTIS KILL TEAM",
-          "IMPERIAL NAVY BREACHERS",
-          "INDOMITOR KILL TEAM",
-          "INQUISITORIAL AGENTS",
-          "PROTEUS KILL TEAM",
-          "SPECTRUS KILL TEAM",
-          "SUBDUCTOR SQUAD",
-          "VIGILANT SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "INQUISITOR IN TERMINATOR ARMOUR",
-      "leader": {
-        "attachesTo": [
-          "DEATHWATCH KILL TEAM",
-          "DEATHWATCH TERMINATOR SQUAD",
-          "EXACTION SQUAD",
-          "FORTIS KILL TEAM",
-          "GREY KNIGHTS TERMINATOR SQUAD",
-          "IMPERIAL NAVY BREACHERS",
-          "INDOMITOR KILL TEAM",
-          "INQUISITORIAL AGENTS",
-          "PROTEUS KILL TEAM",
-          "SISTERS OF BATTLE SQUAD",
-          "SPECTRUS KILL TEAM",
-          "SUBDUCTOR SQUAD",
-          "VIGILANT SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 70
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "INQUISITOR KARAMAZOV",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 140
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "INQUISITOR OSTROMANDEUS",
-      "leader": {
-        "attachesTo": [
-          "EXACTION SQUAD",
-          "IMPERIAL NAVY BREACHERS",
-          "INQUISITORIAL AGENTS",
-          "SISTERS OF BATTLE SQUAD",
-          "SUBDUCTOR SQUAD",
-          "VIGILANT SQUAD"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "JANUS DRAIK",
-      "leader": {
-        "attachesTo": [
-          "IMPERIAL NAVY BREACHERS",
-          "VOIDSMEN-AT-ARMS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "JOKAERO WEAPONSMITH",
-      "leader": {
-        "attachesTo": [
-          "INQUISITORIAL AGENTS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 30
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KILL TEAM CASSIUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "11 models",
-          "models": 11,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 220
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "NEYAM SHAI MURAD",
-      "leader": {
-        "attachesTo": [
-          "IMPERIAL NAVY BREACHERS",
-          "VOIDSMEN-AT-ARMS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PROTEUS KILL TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 320
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SPECTRUS KILL TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "UR-025",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VETERAN BIKE SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 140
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

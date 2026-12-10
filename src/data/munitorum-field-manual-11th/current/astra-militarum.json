@@ -1,6 +1,6 @@
 {
   "faction": "ASTRA MILITARUM",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ABHUMAN AUXILIARIES",
@@ -134,8 +134,8 @@
       "name": "GRIZZLED COMPANY",
       "dp": 3,
       "role": {
-        "name": "PRIORITY ASSETS",
-        "color": "#B8860A"
+        "name": "TAKE AND HOLD",
+        "color": "#2E6B3E"
       },
       "leader": null,
       "tags": [
@@ -636,7 +636,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 65
             }
           ]
         },
@@ -646,7 +646,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 145
+              "points": 130
             }
           ]
         }
@@ -701,7 +701,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 65
             }
           ]
         },
@@ -711,7 +711,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135
+              "points": 120
             }
           ]
         }
@@ -767,7 +767,6 @@
         "attachesTo": [
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KASRKIN",
           "KRIEG COMBAT ENGINEERS",
@@ -811,7 +810,6 @@
         "attachesTo": [
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KASRKIN",
           "KRIEG COMBAT ENGINEERS",
@@ -838,7 +836,6 @@
         "attachesTo": [
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KASRKIN",
           "KRIEG COMBAT ENGINEERS",
@@ -853,7 +850,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 130
             }
           ]
         }
@@ -892,7 +889,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 65
             }
           ]
         },
@@ -902,7 +899,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135
+              "points": 130
             }
           ]
         }
@@ -997,7 +994,7 @@
       ],
       "wargearOptions": [
         {
-          "name": "Bombast field gun",
+          "name": "Bombast Field Gun",
           "points": 10
         }
       ]
@@ -1052,12 +1049,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115,
+              "points": 105,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 125
+              "points": 115
             }
           ]
         }
@@ -1084,7 +1081,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140
+              "points": 130
             }
           ]
         }
@@ -1170,7 +1167,6 @@
       "name": "KRIEG COMMAND SQUAD",
       "leader": {
         "attachesTo": [
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KRIEG COMBAT ENGINEERS"
         ]
@@ -1207,7 +1203,7 @@
       ],
       "wargearOptions": [
         {
-          "name": "Krieg heavy flamer",
+          "name": "Krieg Heavy Flamer",
           "points": 5
         }
       ]
@@ -1259,19 +1255,19 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 195,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 210
+              "points": 195
             }
           ]
         }
       ],
       "wargearOptions": [
         {
-          "name": "Demolisher battle cannon",
+          "name": "Demolisher Battle Cannon",
           "points": 15
         },
         {
@@ -1532,7 +1528,6 @@
           "ATTILAN ROUGH RIDERS",
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "DEATH RIDERS",
           "KASRKIN",
@@ -1590,12 +1585,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85,
+              "points": 90,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 95
+              "points": 110
             }
           ]
         }
@@ -1607,7 +1602,6 @@
         "attachesTo": [
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KASRKIN",
           "KRIEG COMBAT ENGINEERS",
@@ -1695,7 +1689,6 @@
         "attachesTo": [
           "CADIAN SHOCK TROOPS",
           "CATACHAN JUNGLE FIGHTERS",
-          "DEATH KORPS GRENADIER SQUAD",
           "DEATH KORPS OF KRIEG",
           "KASRKIN",
           "KRIEG COMBAT ENGINEERS",
@@ -1754,12 +1747,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 260,
+              "points": 245,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 275
+              "points": 260
             }
           ]
         }
@@ -1776,12 +1769,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 290,
+              "points": 275,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 305
+              "points": 290
             }
           ]
         }
@@ -1994,12 +1987,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 85
+              "points": 70
             }
           ]
         },
@@ -2009,12 +1997,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 150,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 160
+              "points": 150
             }
           ]
         }
@@ -2036,7 +2019,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 70
             }
           ]
         }
@@ -2085,1196 +2068,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "’IRON HAND’ STRAKEN",
-      "leader": {
-        "attachesTo": [
-          "CATACHAN JUNGLE FIGHTERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "AQUILA LANDER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ARKURIAN STORMHAMMER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 480
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ARMAGEDDON-PATTERN MEDUSA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 105
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ARVUS LIGHTER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ATLAS RECOVERY VEHICLE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CARNODON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CENTAUR LIGHT CARRIER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "COLOSSUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CRASSUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DEATH KORPS GRENADIER SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DEATH RIDER COMMISSAR",
-      "leader": {
-        "attachesTo": [
-          "DEATH RIDERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 35
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DOMINUS ARMOURED SIEGE BOMBARD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 325
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "EARTHSHAKER CARRIAGE BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "EARTHSHAKER PLATFORM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ELYSIAN DROP SENTINEL",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 85
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ELYSIAN SNIPER SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GORGON HEAVY TRANSPORT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 275
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GRIFFON MORTAR CARRIER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 115
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HADES BREACHING DRILL",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HEAVY MORTAR TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HEAVY QUAD LAUNCHER TEAM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HELL’S LAST",
-      "leader": {
-        "attachesTo": [
-          "CADIAN SHOCK TROOPS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "HYDRA PLATFORM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MACHARIUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 310
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MACHARIUS OMEGA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 310
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MACHARIUS VANQUISHER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 285
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MACHARIUS VULCAN",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 310
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MALCADOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 250
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MALCADOR ANNIHILATOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 270
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MALCADOR DEFENDER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 310
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MALCADOR INFERNUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 235
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MANTICORE PLATFORM",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MARAUDER BOMBER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 345
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MARAUDER DESTROYER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 375
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MEDUSA CARRIAGE BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 125
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MINOTAUR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 225
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MUKAALI RIDERS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MUNITORUM SERVITORS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 35
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PRAETOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 275
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PROVISIONALLY PREPARED",
-      "leader": {
-        "attachesTo": [
-          "RATLINGS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "QUARTERMASTER CADRE SQUAD",
-      "leader": {
-        "attachesTo": [
-          "DEATH KORPS GRENADIER SQUAD",
-          "DEATH KORPS OF KRIEG",
-          "KRIEG COMBAT ENGINEERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 45
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RAPIER LASER DESTROYER BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 35
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 70
-            }
-          ]
-        },
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 105
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REGIMENTAL ATTACHÉS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "REIN AND RAUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SABRE WEAPONS BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 45
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SALAMANDER COMMAND VEHICLE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SALAMANDER SCOUT VEHICLE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SENTINEL POWERLIFTER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 55
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SERGEANT HARKER",
-      "leader": {
-        "attachesTo": [
-          "CATACHAN JUNGLE FIGHTERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STORM CHIMERA",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STORMBLADE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 415
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STYGIES DESTROYER TANK HUNTER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TARANTULA BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        },
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TAUROS ASSAULT VEHICLE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TAUROS VENATOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TROJAN SUPPORT VEHICLE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VALDOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 285
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VALKYRIE SKY TALON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 185
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VENDETTA GUNSHIP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 255
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VOSS-PATTERN LIGHTNING",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VULTURE GUNSHIP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 225
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

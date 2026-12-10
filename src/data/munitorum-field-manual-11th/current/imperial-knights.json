@@ -1,6 +1,6 @@
 {
   "faction": "IMPERIAL KNIGHTS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "DOMINUS FOEBREAKERS",
@@ -100,7 +100,7 @@
     },
     {
       "name": "QUESTORIS COMPANIONS",
-      "dp": 3,
+      "dp": 2,
       "role": {
         "name": "TAKE AND HOLD",
         "color": "#2E6B3E"
@@ -426,12 +426,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 425,
+              "points": 435,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 450
+              "points": 460
             }
           ]
         }
@@ -608,12 +608,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 390,
+              "points": 400,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 405
+              "points": 415
             }
           ]
         }
