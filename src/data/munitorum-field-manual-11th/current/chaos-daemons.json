@@ -1,6 +1,6 @@
 {
   "faction": "CHAOS DAEMONS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "BLOOD LEGION",
@@ -325,7 +325,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 100
             }
           ]
         }
@@ -346,7 +346,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 65
+              "points": 55
             }
           ]
         }
@@ -363,12 +363,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 320,
+              "points": 310,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 335
+              "points": 325
             }
           ]
         }
@@ -385,7 +385,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 125
+              "points": 115
             }
           ]
         }
@@ -402,7 +402,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 105
             }
           ]
         }
@@ -445,12 +445,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115,
+              "points": 100,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 125
+              "points": 110
             }
           ]
         }
@@ -467,7 +467,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100
+              "points": 90
             }
           ]
         }
@@ -484,7 +484,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 165
+              "points": 190
             }
           ]
         }
@@ -501,7 +501,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190
+              "points": 175
             }
           ]
         }
@@ -613,12 +613,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 215
+              "points": 205
             }
           ]
         }
@@ -711,12 +711,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 265,
+              "points": 255,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 280
+              "points": 270
             }
           ]
         }
@@ -753,9 +753,7 @@
       "name": "HORTICULOUS SLIMUX",
       "leader": {
         "attachesTo": [
-          "BEASTS OF NURGLE",
-          "PLAGUE TOADS",
-          "POX RIDERS"
+          "BEASTS OF NURGLE"
         ]
       },
       "support": null,
@@ -804,7 +802,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 305
+              "points": 285
             }
           ]
         }
@@ -864,12 +862,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 320,
+              "points": 310,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 340
+              "points": 330
             }
           ]
         }
@@ -886,7 +884,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 45
+              "points": 40
             }
           ]
         },
@@ -930,7 +928,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 105
             }
           ]
         }
@@ -947,7 +945,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 100
             }
           ]
         },
@@ -957,7 +955,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 220
+              "points": 200
             }
           ]
         }
@@ -1022,7 +1020,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 280
+              "points": 270
             }
           ]
         }
@@ -1305,7 +1303,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 105
+              "points": 95
             }
           ]
         }
@@ -1322,7 +1320,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95
+              "points": 85
             }
           ]
         }
@@ -1369,200 +1367,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "AETAOS’RAU’KERES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 315
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "AN’GGRATH THE UNBOUND",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 415
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "FURIES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GIANT CHAOS SPAWN",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HERALD OF SLAANESH ON STEED OF SLAANESH",
-      "leader": {
-        "attachesTo": [
-          "SEEKERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 70
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PLAGUE TOADS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "POX RIDERS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SCABEIATHRAX THE BLOATED",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 275
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SPINED CHAOS BEAST",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 145
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "ZARAKYNEL",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 320
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "faction": "EMPEROR’S CHILDREN",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "CARNIVAL OF EXCESS",
@@ -300,12 +300,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70,
+              "points": 75,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 80
+              "points": 85
             }
           ]
         }
@@ -378,12 +378,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 205,
+              "points": 190,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 225
+              "points": 210
             }
           ]
         }
@@ -417,7 +417,7 @@
         },
         {
           "name": "Hades Lascannon",
-          "points": 15
+          "points": 10
         }
       ]
     },
@@ -459,7 +459,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 340
+              "points": 315
             }
           ]
         }
@@ -476,7 +476,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175
+              "points": 155
             }
           ]
         }
@@ -493,7 +493,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95
+              "points": 90
             }
           ]
         },
@@ -612,12 +612,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 175
+              "points": 165
             }
           ]
         }
@@ -684,7 +684,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100
+              "points": 90
             }
           ]
         }
@@ -711,7 +711,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190
+              "points": 180
             }
           ]
         }

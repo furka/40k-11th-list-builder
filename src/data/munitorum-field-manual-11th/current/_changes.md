@@ -1,79 +1,1708 @@
-## MFM changes — V1.6 (scraped 2026-10-26)
+## MFM changes — V1.7 (scraped 2026-12-10)
 
-Diff vs prior snapshot `v1.6-2026-10-14`.
+Diff vs prior snapshot `v1.6-2026-10-26`.
 
-9 faction(s) changed.
+28 faction(s) changed.
 
 ### ADEPTA SORORITAS
 
+- AESTRED THURGA AND AGATHAE DOLAN
+  - leader: - CRUSADERS
+- **- REMOVED** BATTLE SANCTUM
+- CANONESS
+  - leader: - CRUSADERS
+- CASTIGATOR
+  - 1 model: **165 → 175** ↑ (+10)
+- CELESTIAN INSIDIANTS
+  - 10 models: tier structure changed
+- **- REMOVED** CELESTIAN SACRESANT AVELINE
+- **- REMOVED** CRUSADERS
+- **- REMOVED** DEATH CULT ASSASSINS
+- DIALOGUS
+  - 1 model: **40 → 30** ↓ (-10)
+  - support: - CRUSADERS
+- DOGMATA
+  - 1 model: **45 → 35** ↓ (-10)
+  - support: - CRUSADERS
+- DOMINION SQUAD
+  - 10 models: **90 → 100** ↑ (+10)
+- EXORCIST
+  - 1 model: **175 → 180** ↑ (+5)
+- HOSPITALLER
+  - support: - CRUSADERS
+- IMAGIFIER
+  - 1 model: **55 → 45** ↓ (-10)
+  - support: - CRUSADERS
+- IMMOLATOR
+  - 1 model: **100 → 110** ↑ (+10)
+- INTRANZIA FRAYE
+  - 1 model: **135 → 155** ↑ (+20)
+- JUNITH ERUITA
+  - leader: - CRUSADERS
+- MINISTORUM PRIEST
+  - leader: - CRUSADERS
+- MORTIFIERS
+  - 2 models: **130 → 140** ↑ (+10)
+- MORVENN VAHL
+  - 1 model: **215 → 245** ↑ (+30)
+- PALATINE
+  - leader: - CRUSADERS
+- PARAGON WARSUITS
+  - 3 models: **165 → 185** ↑ (+20)
+- REPENTIA SQUAD
+  - 5 models: tier structure changed
+  - 10 models: **140 → 150** ↑ (+10)
+- **- REMOVED** REPRESSOR
+- SAINT CELESTINE
+  - 3 models: **135 → 125** ↓ (-10)
+- SORORITAS RHINO
+  - 1 model: **65 → 75** ↑ (+10)
+- TRIUMPH OF SAINT KATHERINE
+  - 1 model: **245 → 260** ↑ (+15)
+  - leader: - CRUSADERS
 - Detachments
-  - **PENITENT HOST**
-    - leader: - REPENTIA SQUAD
-    - **+ enhancement added:** LEADER: @ 0pts
+  - **CHORUS OF CONDEMNATION**
+    - enhancement Symphonic Payload: **10 → 15** ↑ (+5)
+
+### ADEPTUS CUSTODES
+
+- **- REMOVED** ALEYA
+- AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS
+  - 3 models: **285 → 270** ↓ (-15)
+- AQUILON TERMINATORS WITH SOLARITE POWER TALONS
+  - 3 models: **275 → 260** ↓ (-15)
+- BLADE CHAMPION
+  - 1 model: **175 → 165** ↓ (-10)
+- CONTEMPTOR-GALATUS DREADNOUGHT
+  - 1 model: **220 → 230** ↑ (+10)
+- CORONUS GRAV-CARRIER
+  - 1 model: **225 → 210** ↓ (-15)
+- CUSTODIAN GUARD SODALITY
+  - 3 models: **240 → 230** ↓ (-10)
+- **- REMOVED** CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS
+- **- REMOVED** CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS
+- CUSTODIAN WARDENS
+  - 2 models: **200 → 190** ↓ (-10)
+  - 3 models: **295 → 285** ↓ (-10)
+- GYRFALCON JETBIKE SODALITY
+  - 2 models: **260 → 250** ↓ (-10)
+- PALLAS GRAV-ATTACK
+  - 1 model: **135 → 125** ↓ (-10)
+- **- REMOVED** SAGITTARUM CUSTODIANS SODALITY
+- SENTINEL GUARD SODALITY
+  - 3 models: **240 → 230** ↓ (-10)
+- SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR
+  - 1 model: **185 → 175** ↓ (-10)
+- TELEMON HEAVY DREADNOUGHT
+  - 1 model: **280 → 290** ↑ (+10)
+- TRAJANN VALORIS
+  - 1 model: **265 → 280** ↑ (+15)
+- **- REMOVED** VALERIAN
+- VENATARI WITH KINETIC DESTROYERS
+  - 3 models: **255 → 230** ↓ (-25)
+- **- REMOVED** VENERABLE CONTEMPTOR DREADNOUGHT
+- **- REMOVED** VENERABLE LAND RAIDER
+- VERTUS PRAETORS
+  - 2 models: tier structure changed
+  - 3 models: tier structure changed
+- Detachments
+  - **AURIC CHAMPIONS**
+    - enhancement Superior Creation: **30 → 35** ↑ (+5)
+  - **MIGHT OF THE MORITOI**
+    - enhancement Augury Uplink (one per army): **30 → 40** ↑ (+10)
+
+### ADEPTUS MECHANICUS
+
+- BELISARIUS CAWL
+  - 1 model: **220 → 245** ↑ (+25)
+- CORPUSCARII ELECTRO-PRIESTS
+  - 5 models: **60 → 50** ↓ (-10)
+  - 10 models: **120 → 100** ↓ (-20)
+- FULGURITE ELECTRO-PRIESTS
+  - 5 models: **65 → 55** ↓ (-10)
+  - 10 models: **130 → 110** ↓ (-20)
+- HASTARII EXTERMINATORS
+  - 5 models: **100 → 90** ↓ (-10)
+- IRONSTRIDER BALLISTARII
+  - 1 model: **80 → 85** ↑ (+5)
+  - 2 models: **160 → 170** ↑ (+10)
+  - 3 models: **250 → 265** ↑ (+15)
+- KASTELAN ROBOTS
+  - 4 models: **300 → 320** ↑ (+20)
+- KATAPHRON BREACHERS
+  - 3 models: **140 → 130** ↓ (-10)
+  - 6 models: **290 → 260** ↓ (-30)
+- ONAGER DUNECRAWLER
+  - 1 model: **150 → 160** ↑ (+10)
+- **- REMOVED** SECUTARII HOPLITES
+- **- REMOVED** SECUTARII PELTASTS
+- SKITARII MARSHAL
+  - 1 model: **35 → 30** ↓ (-5)
+  - support: - SECUTARII HOPLITES, - SECUTARII PELTASTS
+- SKITARII VANGUARD
+  - 10 models: **85 → 80** ↓ (-5)
+- SKORPIUS DISINTEGRATOR
+  - 1 model: **160 → 170** ↑ (+10)
+- SYDONIAN DRAGOONS WITH RADIUM JEZZAILS
+  - 1 model: **55 → 50** ↓ (-5)
+  - 2 models: **95 → 90** ↓ (-5)
+  - 3 models: **140 → 130** ↓ (-10)
+- TECH-PRIEST DOMINUS
+  - leader: - SECUTARII HOPLITES, - SECUTARII PELTASTS
+- TECH-PRIEST ENGINSEER
+  - 1 model: **55 → 65** ↑ (+10)
+  - leader: - SECUTARII HOPLITES, - SECUTARII PELTASTS
+- TECH-PRIEST MANIPULUS
+  - leader: - SECUTARII HOPLITES, - SECUTARII PELTASTS
+- TECHNOARCHEOLOGIST
+  - support: - SECUTARII HOPLITES, - SECUTARII PELTASTS
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- THULIA GHULD
+  - 1 model: **180 → 205** ↑ (+25)
+- **- REMOVED** X-101
+- Detachments
+  - **COHORT CYBERNETICA**
+    - enhancement Necromechanic: **20 → 40** ↑ (+20)
+
+### AELDARI
+
+- **- REMOVED** AMALLYN SHADOWGUIDE
+- ASURMEN
+  - 1 model: **135 → 125** ↓ (-10)
+- **- REMOVED** AUTARCH SKYRUNNER
+- **- REMOVED** BONESINGER
+- **- REMOVED** COBRA
+- **- REMOVED** CORSAIR CLOUD DANCER BAND
+- **- REMOVED** CORSAIR REAVER BAND
+- CORSAIR SKYREAVERS
+  - 5 models: **75 → 70** ↓ (-5)
+- CORSAIR VOIDSCARRED
+  - 10 models: **140 → 125** ↓ (-15)
+- CRIMSON HUNTER
+  - 1 model: **160 → 145** ↓ (-15)
+- DEATH JESTER
+  - 1 model: **65 → 60** ↓ (-5)
+- ELDRAD ULTHRAN
+  - 1 model: **120 → 110** ↓ (-10)
+- FIRE PRISM
+  - 1 model: **150 → 140** ↓ (-10)
+- **- REMOVED** FIRESTORM
+- HEMLOCK WRAITHFIGHTER
+  - 1 model: **155 → 140** ↓ (-15)
+- **- REMOVED** HORNET
+- **- REMOVED** ILLIC NIGHTSPEAR
+- **- REMOVED** IRILLYTH
+- **- REMOVED** KARANDRAS
+- KHARSETH
+  - leader: - CORSAIR REAVER BAND
+- **- REMOVED** LYNX
+- MAUGAN RA
+  - 1 model: **100 → 90** ↓ (-10)
+- NIGHT SPINNER
+  - 1 model: **165 → 155** ↓ (-10)
+- **- REMOVED** NIGHTWING
+- **- REMOVED** PHOENIX
+- PRINCE YRIEL
+  - leader: - CORSAIR REAVER BAND
+- **- REMOVED** SCORPION
+- **- REMOVED** SHADOW SPECTRES
+- SHROUD RUNNERS
+  - 3 models: **90 → 85** ↓ (-5)
+- **- REMOVED** SKATHACH WRAITHKNIGHT
+- SKYWEAVERS
+  - 2 models: **90 → 80** ↓ (-10)
+  - 4 models: **180 → 160** ↓ (-20)
+- SOLITAIRE
+  - 1 model: **105 → 95** ↓ (-10)
+- STRIKING SCORPIONS
+  - 5 models: **75 → 70** ↓ (-5)
+  - 10 models: **145 → 130** ↓ (-15)
+- SWOOPING HAWKS
+  - 5 models: **95 → 90** ↓ (-5)
+- THE VISARCH
+  - support: - CORSAIR REAVER BAND
+- TROUPE
+  - 5 models: **85 → 75** ↓ (-10)
+  - 6 models: **100 → 90** ↓ (-10)
+  - 11 models: **190 → 175** ↓ (-15)
+  - 12 models: **205 → 180** ↓ (-25)
+- **- REMOVED** VAMPIRE HUNTER
+- **- REMOVED** VAMPIRE RAIDER
+- VOIDWEAVER
+  - 1 model: **115 → 105** ↓ (-10)
+- **- REMOVED** WARP HUNTER
+- WARP SPIDERS
+  - 5 models: **105 → 100** ↓ (-5)
+  - 10 models: **200 → 190** ↓ (-10)
+- **- REMOVED** WASP ASSAULT WALKER
+- **- REMOVED** WEBWAY GATE
+- **- REMOVED** WRAITHSEER
+- YVRAINE
+  - leader: - CORSAIR REAVER BAND
 
 ### ASTRA MILITARUM
 
+- **- REMOVED** AQUILA LANDER
+- **- REMOVED** ARKURIAN STORMHAMMER
+- **- REMOVED** ARMAGEDDON-PATTERN MEDUSA
+- **- REMOVED** ARVUS LIGHTER
+- **- REMOVED** ATLAS RECOVERY VEHICLE
+- CADIAN SHOCK TROOPS
+  - 10 models: **70 → 65** ↓ (-5)
+  - 20 models: **145 → 130** ↓ (-15)
+- **- REMOVED** CARNODON
+- CATACHAN JUNGLE FIGHTERS
+  - 10 models: **70 → 65** ↓ (-5)
+  - 20 models: **135 → 120** ↓ (-15)
+- **- REMOVED** CENTAUR LIGHT CARRIER
+- **- REMOVED** COLOSSUS
+- COMMISSAR
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- COMMISSAR GRAVES ON FOOT
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- COMMISSAR YARRICK
+  - 1 model: **110 → 130** ↑ (+20)
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- **- REMOVED** CRASSUS
+- **- REMOVED** DEATH KORPS GRENADIER SQUAD
+- DEATH KORPS OF KRIEG
+  - 10 models: **70 → 65** ↓ (-5)
+  - 20 models: **135 → 130** ↓ (-5)
+- **- REMOVED** DEATH RIDER COMMISSAR
+- **- REMOVED** DOMINUS ARMOURED SIEGE BOMBARD
+- **- REMOVED** EARTHSHAKER CARRIAGE BATTERY
+- **- REMOVED** EARTHSHAKER PLATFORM
+- **- REMOVED** ELYSIAN DROP SENTINEL
+- **- REMOVED** ELYSIAN SNIPER SQUAD
+- **- REMOVED** GORGON HEAVY TRANSPORT
+- **- REMOVED** GRIFFON MORTAR CARRIER
+- **- REMOVED** HADES BREACHING DRILL
+- **- REMOVED** HEAVY MORTAR TEAM
+- **- REMOVED** HEAVY QUAD LAUNCHER TEAM
+- HELLHOUND
+  - 1 model: **115 → 105** ↓ (-10)
+- **- REMOVED** HELL’S LAST
+- HIPPOGRIFF AFV
+  - 2 models: **140 → 130** ↓ (-10)
+- **- REMOVED** HYDRA PLATFORM
+- KRIEG COMMAND SQUAD
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- LEMAN RUSS COMMANDER
+  - 1 model: **195 → 180** ↓ (-15)
+- LORD SOLAR LEONTUS
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- **- REMOVED** MACHARIUS
+- **- REMOVED** MACHARIUS OMEGA
+- **- REMOVED** MACHARIUS VANQUISHER
+- **- REMOVED** MACHARIUS VULCAN
+- **- REMOVED** MALCADOR
+- **- REMOVED** MALCADOR ANNIHILATOR
+- **- REMOVED** MALCADOR DEFENDER
+- **- REMOVED** MALCADOR INFERNUS
+- **- REMOVED** MANTICORE PLATFORM
+- **- REMOVED** MARAUDER BOMBER
+- **- REMOVED** MARAUDER DESTROYER
+- **- REMOVED** MEDUSA CARRIAGE BATTERY
+- MILITARUM TEMPESTUS COMMAND SQUAD
+  - 5 models: **85 → 90** ↑ (+5)
+- MINISTORUM PRIEST
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- **- REMOVED** MINOTAUR
+- **- REMOVED** MUKAALI RIDERS
+- **- REMOVED** MUNITORUM SERVITORS
+- **- REMOVED** PRAETOR
+- PRIMARIS PSYKER
+  - leader: - DEATH KORPS GRENADIER SQUAD
+- **- REMOVED** PROVISIONALLY PREPARED
+- **- REMOVED** QUARTERMASTER CADRE SQUAD
+- **- REMOVED** RAPIER LASER DESTROYER BATTERY
+- **- REMOVED** REGIMENTAL ATTACHÉS
+- **- REMOVED** REIN AND RAUS
+- ROGAL DORN BATTLE TANK
+  - 1 model: **260 → 245** ↓ (-15)
+- ROGAL DORN COMMANDER
+  - 1 model: **290 → 275** ↓ (-15)
+- **- REMOVED** SABRE WEAPONS BATTERY
+- **- REMOVED** SALAMANDER COMMAND VEHICLE
+- **- REMOVED** SALAMANDER SCOUT VEHICLE
+- **- REMOVED** SENTINEL POWERLIFTER
+- **- REMOVED** SERGEANT HARKER
+- **- REMOVED** STORM CHIMERA
+- **- REMOVED** STORMBLADE
+- **- REMOVED** STYGIES DESTROYER TANK HUNTER
+- **- REMOVED** TARANTULA BATTERY
+- **- REMOVED** TAUROS ASSAULT VEHICLE
+- **- REMOVED** TAUROS VENATOR
+- TEMPESTUS SCIONS
+  - 5 models: **75 → 70** ↓ (-5)
+  - 10 models: tier structure changed
+- **- REMOVED** TROJAN SUPPORT VEHICLE
+- URSULA CREED
+  - 1 model: **85 → 70** ↓ (-15)
+- **- REMOVED** VALDOR
+- **- REMOVED** VALKYRIE SKY TALON
+- **- REMOVED** VENDETTA GUNSHIP
+- **- REMOVED** VOSS-PATTERN LIGHTNING
+- **- REMOVED** VULTURE GUNSHIP
+- **- REMOVED** ’IRON HAND’ STRAKEN
 - Detachments
-  - **ABHUMAN AUXILIARIES**
-    - leader: - BULLGRYN SQUAD, - OGRYN SQUAD
-    - **+ enhancement added:** LEADER: @ 0pts
   - **GRIZZLED COMPANY**
-    - leader: - BULLGRYN SQUAD, - OGRYN SQUAD
-    - **+ enhancement added:** LEADER: @ 0pts
+    - role: PRIORITY ASSETS → TAKE AND HOLD
+
+### BLACK TEMPLARS
+
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- APOTHECARY
+  - support: + VANGUARD VETERAN SQUAD
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- CASTELLAN
+  - 1 model: **75 → 65** ↓ (-10)
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN GRIMALDUS
+  - 4 models: **120 → 110** ↓ (-10)
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** HAMMERFALL BUNKER
+- HIGH MARSHAL HELBRECHT
+  - 1 model: **125 → 115** ↓ (-10)
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** MASTODON
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **265 → 270** ↑ (+5)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- SWORD BRETHREN SQUAD
+  - 4 models: **115 → 105** ↓ (-10)
+  - 5 models: **140 → 130** ↓ (-10)
+  - 9 models: **250 → 235** ↓ (-15)
+  - 10 models: **275 → 260** ↓ (-15)
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- TERMINATOR ASSAULT SQUAD
+  - 10 models: **340 → 360** ↑ (+20)
+- TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- **- REMOVED** VENERABLE DREADNOUGHT
+- **- REMOVED** VINDICATOR
+- **- REMOVED** WHIRLWIND
+- Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
+  - **+ NEW detachment** GLADIUS TASK FORCE
+
+### BLOOD ANGELS
+
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- APOTHECARY
+  - support: + VANGUARD VETERAN SQUAD
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BAAL PREDATOR
+  - 1 model: **135 → 145** ↑ (+10)
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- **+ NEW** BLOOD ANGELS CHAPLAIN WITH JUMP PACK: 1 model @ 75pts
+- **- REMOVED** BROTHER CORBULO
+- **- REMOVED** CAPTAIN TYCHO
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- CHIEF LIBRARIAN MEPHISTON
+  - 1 model: **175 → 160** ↓ (-15)
+- COMMANDER DANTE
+  - 1 model: **140 → 130** ↓ (-10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- **- REMOVED** DEATH COMPANY DREADNOUGHT WITH MAGNA-GRAPPLE
+- **- REMOVED** DEATH COMPANY MARINES WITH BOLTGUNS
+- **- REMOVED** DEATH COMPANY MARINES WITH BOLTGUNS AND JUMP PACKS
+- DEATH COMPANY MARINES WITH JUMP PACKS
+  - 5 models: **130 → 120** ↓ (-10)
+  - 10 models: **260 → 240** ↓ (-20)
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** FURIOSO DREADNOUGHT
+- **- REMOVED** GABRIEL SETH
+- **- REMOVED** HAMMERFALL BUNKER
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- **- REMOVED** LIBRARIAN DREADNOUGHT
+- LIBRARIAN IN PHOBOS ARMOUR
+  - 1 model: **75 → 85** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** MASTODON
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **260 → 270** ↑ (+10)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- SANGUINARY GUARD
+  - 3 models: tier structure changed
+  - 6 models: **275 → 290** ↑ (+15)
+- **- REMOVED** SANGUINARY PRIEST WITH JUMP PACK
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- TERMINATOR ASSAULT SQUAD
+  - 10 models: **340 → 360** ↑ (+20)
+- TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- THE SANGUINOR
+  - 1 model: **120 → 110** ↓ (-10)
+- **- REMOVED** TYCHO THE LOST
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- **- REMOVED** VENERABLE DREADNOUGHT
+- **- REMOVED** VINDICATOR
+- **- REMOVED** WHIRLWIND
+- Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
+
+### CHAOS DAEMONS
+
+- **- REMOVED** AETAOS’RAU’KERES
+- **- REMOVED** AN’GGRATH THE UNBOUND
+- BLOODLETTERS
+  - 10 models: **110 → 100** ↓ (-10)
+- BLOODMASTER
+  - 1 model: **65 → 55** ↓ (-10)
+- BLOODTHIRSTER
+  - 1 model: **320 → 310** ↓ (-10)
+- BLUE HORRORS
+  - 10 models: **125 → 115** ↓ (-10)
+- BURNING CHARIOT
+  - 1 model: **115 → 105** ↓ (-10)
+- CONTORTED EPITOME
+  - 1 model: **115 → 100** ↓ (-15)
+- DAEMON PRINCE OF CHAOS
+  - 1 model: **165 → 190** ↑ (+25)
+- DAEMON PRINCE OF CHAOS WITH WINGS
+  - 1 model: **190 → 175** ↓ (-15)
+- DAEMONETTES
+  - 10 models: **100 → 90** ↓ (-10)
+- FIENDS
+  - 6 models: **190 → 180** ↓ (-10)
+- **- REMOVED** FURIES
+- **- REMOVED** GIANT CHAOS SPAWN
+- GREAT UNCLEAN ONE
+  - 1 model: **265 → 255** ↓ (-10)
+- **- REMOVED** HERALD OF SLAANESH ON STEED OF SLAANESH
+- HORTICULOUS SLIMUX
+  - leader: - PLAGUE TOADS, - POX RIDERS
+- KAIROS FATEWEAVER
+  - 1 model: **305 → 285** ↓ (-20)
+- LORD OF CHANGE
+  - 1 model: **320 → 310** ↓ (-10)
+- NURGLINGS
+  - 3 models: **45 → 40** ↓ (-5)
+- PLAGUE DRONES
+  - 3 models: **110 → 100** ↓ (-10)
+  - 6 models: **220 → 200** ↓ (-20)
+- **- REMOVED** PLAGUE TOADS
+- PLAGUEBEARERS
+  - 10 models: **115 → 105** ↓ (-10)
+- **- REMOVED** POX RIDERS
+- ROTIGUS
+  - 1 model: **280 → 270** ↓ (-10)
+- **- REMOVED** SCABEIATHRAX THE BLOATED
+- **- REMOVED** SPINED CHAOS BEAST
+- THE CHANGELING
+  - 1 model: **105 → 95** ↓ (-10)
+- THE MASQUE OF SLAANESH
+  - 1 model: **95 → 85** ↓ (-10)
+- **- REMOVED** ZARAKYNEL
+
+### CHAOS KNIGHTS
+
+- KNIGHT TYRANT
+  - 1 model: **390 → 400** ↑ (+10)
+- Detachments
+  - **INFERNAL LANCE**
+    - enhancement Blasphemous Engine: **35 → 25** ↓ (-10)
+  - **LORDS OF DREAD**
+    - enhancement Blade of Celerity: **35 → 25** ↓ (-10)
+    - enhancement Blessing of the Dark Master: **20 → 30** ↑ (+10)
+  - **TRAITORIS LANCE**
+    - enhancement Malevolent Heraldry: **30 → 20** ↓ (-10)
 
 ### CHAOS SPACE MARINES
 
+- **- REMOVED** BLOOD SLAUGHTERER
+- CHAOS BIKERS
+  - 3 models: **80 → 75** ↓ (-5)
+- **- REMOVED** CHAOS DEIMOS PREDATOR
+- **- REMOVED** CHAOS LORD ON BIKE
+- **- REMOVED** CHAOS LORD ON DISC OF TZEENTCH
+- **- REMOVED** CHAOS LORD ON JUGGERNAUT
+- **- REMOVED** CHAOS LORD ON PALANQUIN OF NURGLE
+- **- REMOVED** CHAOS LORD ON STEED OF SLAANESH
+- CHAOS LORD WITH JUMP PACK
+  - 1 model: **85 → 75** ↓ (-10)
+- CHAOS PREDATOR ANNIHILATOR
+  - 1 model: **140 → 130** ↓ (-10)
+- CHAOS PREDATOR DESTRUCTOR
+  - 1 model: **145 → 135** ↓ (-10)
+- CHAOS RHINO
+  - 1 model: **65 → 75** ↑ (+10)
+- CHAOS TERMINATOR SQUAD
+  - 5 models: tier structure changed
+  - 10 models: **370 → 390** ↑ (+20)
+- **- REMOVED** CHAOS THUNDERHAWK
+- CHAOS VINDICATOR
+  - 1 model: **180 → 170** ↓ (-10)
+- CHOSEN
+  - 5 models: **140 → 130** ↓ (-10)
+  - 10 models: **280 → 260** ↓ (-20)
+- CULTIST FIREBRAND
+  - leader: - CULTIST MOB WITH FIREARMS, - NEGAVOLT CULTISTS
+- **- REMOVED** CULTIST MOB WITH FIREARMS
+- CYPHER
+  - 1 model: **95 → 90** ↓ (-5)
+- DARK APOSTLE
+  - leader: - CULTIST MOB WITH FIREARMS, - NEGAVOLT CULTISTS
+- DARK COMMUNE
+  - leader: - CULTIST MOB WITH FIREARMS, - NEGAVOLT CULTISTS
+- **- REMOVED** DECIMATOR
+- **- REMOVED** DREADCLAW DROP POD
+- **- REMOVED** EXALTED CHAMPION
+- FABIUS BILE
+  - leader: - CULTIST MOB WITH FIREARMS, - NEGAVOLT CULTISTS
+- **- REMOVED** GELLERPOX INFECTED
+- **- REMOVED** GREATER BLIGHT DRONE
+- **- REMOVED** GREATER BRASS SCORPION
+- HAARKEN WORLDCLAIMER
+  - 1 model: **95 → 85** ↓ (-10)
+- HAVOCS
+  - 5 models: **135 → 125** ↓ (-10)
+- HELDRAKE
+  - 1 model: **175 → 155** ↓ (-20)
+- **- REMOVED** HELL BLADE
+- **- REMOVED** HELL TALON
+- **- REMOVED** KHARYBDIS ASSAULT CLAW
+- **- REMOVED** KYTAN RAVAGER
+- LEGIONARIES
+  - 5 models: **95 → 85** ↓ (-10)
+  - 10 models: **180 → 165** ↓ (-15)
+- MASTER OF EXECUTIONS
+  - 1 model: **75 → 65** ↓ (-10)
+- MASTERS OF THE MAELSTROM
+  - 5 models: **150 → 140** ↓ (-10)
+- **- REMOVED** MUTOID VERMIN
+- **- REMOVED** NEGAVOLT CULTISTS
+- OBLITERATORS
+  - 2 models: **160 → 150** ↓ (-10)
+- POSSESSED
+  - 5 models: **130 → 120** ↓ (-10)
+- RAPTORS
+  - 5 models: **115 → 105** ↓ (-10)
+  - 10 models: **225 → 210** ↓ (-15)
+- RED CORSAIRS RAIDERS
+  - 5 models: **120 → 110** ↓ (-10)
+  - 10 models: **220 → 200** ↓ (-20)
+- **- REMOVED** RENEGADE ENFORCER
+- **- REMOVED** RENEGADE HEAVY WEAPONS SQUAD
+- **- REMOVED** RENEGADE OGRYN BEAST HANDLER
+- **- REMOVED** RENEGADE OGRYN BRUTES
+- **- REMOVED** RENEGADE PLAGUE OGRYNS
+- **- REMOVED** ROGUE PSYKER
+- **- REMOVED** SORCERER ON BIKE
+- **- REMOVED** SORCERER ON DISC OF TZEENTCH
+- **- REMOVED** SORCERER ON PALANQUIN OF NURGLE
+- **- REMOVED** SORCERER ON STEED OF SLAANESH
+- WARP TALONS
+  - 5 models: **130 → 115** ↓ (-15)
 - Detachments
-  - **MURDERTALON RAIDERS**
-    - leader: - WARP TALONS
-    - **+ enhancement added:** LEADER: @ 0pts
+  - **CREATIONS OF BILE**
+    - DP: **3 → 2**
+    - role: TAKE AND HOLD → PURGE THE FOE
+  - **HURON’S MARAUDERS**
+    - DP: **3 → 2**
+    - role: DISRUPTION → PURGE THE FOE
   - **NIGHTMARE HUNT**
-    - leader: - WARP TALONS
-    - **+ enhancement added:** LEADER: @ 0pts
+    - role: DISRUPTION → RECONNAISSANCE
+  - **RENEGADE RAIDERS**
+    - DP: **3 → 2**
+    - role: PRIORITY ASSETS → RECONNAISSANCE
+  - **WARPSTRIKE CHAMPIONS**
+    - role: DISRUPTION → PURGE THE FOE
+
+### DARK ANGELS
+
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- APOTHECARY
+  - support: + VANGUARD VETERAN SQUAD
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BELIAL
+  - leader: - DEATHWING COMMAND SQUAD
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- **- REMOVED** DEATHWING COMMAND SQUAD
+- **- REMOVED** DEATHWING STRIKEMASTER
+- DEATHWING TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** HAMMERFALL BUNKER
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- LAND SPEEDER VENGEANCE
+  - 1 model: **150 → 160** ↑ (+10)
+- LIBRARIAN IN PHOBOS ARMOUR
+  - 1 model: **75 → 85** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- LION EL’JONSON
+  - 1 model: **415 → 385** ↓ (-30)
+- **- REMOVED** MASTODON
+- NEPHILIM JETFIGHTER
+  - 1 model: **200 → 210** ↑ (+10)
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- RAVENWING COMMAND SQUAD
+  - 3 models: **115 → 135** ↑ (+20)
+- RAVENWING DARKSHROUD
+  - 1 model: **80 → 110** ↑ (+30)
+- **- REMOVED** RAVENWING TALONMASTER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **260 → 270** ↑ (+10)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- TERMINATOR ASSAULT SQUAD
+  - 10 models: **340 → 360** ↑ (+20)
+- TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- **- REMOVED** VENERABLE DREADNOUGHT
+- **- REMOVED** VINDICATOR
+- **- REMOVED** WHIRLWIND
+- Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
+  - **DARKFLIGHT PURSUIT**
+    - tags: + UNIQUE: IRONSTORM
+    - **+ enhancement added:** Nightforged Battery @ 10pts
+    - **- enhancement removed:** Nightforged Battery (Upgarde) (was 10pts)
+
+### DEATH GUARD
+
+- BLIGHTLORD TERMINATORS
+  - 10 models: **370 → 390** ↑ (+20)
+- CHAOS RHINO
+  - 1 model: **75 → 85** ↑ (+10)
+- DAEMON PRINCE OF NURGLE
+  - 1 model: **185 → 170** ↓ (-15)
+- **- REMOVED** DEATH GUARD CHAOS LORD
+- **- REMOVED** DEATH GUARD CHAOS LORD IN TERMINATOR ARMOUR
+- **- REMOVED** DEATH GUARD CULTISTS
+- **- REMOVED** DEATH GUARD POSSESSED
+- **- REMOVED** DEATH GUARD SORCERER IN TERMINATOR ARMOUR
+- GREAT UNCLEAN ONE
+  - 1 model: **265 → 255** ↓ (-10)
+- MALIGNANT PLAGUECASTER
+  - 1 model: **60 → 75** ↑ (+15)
+- MORTARION
+  - 1 model: **375 → 390** ↑ (+15)
+- MYPHITIC BLIGHT-HAULERS
+  - 1 model: **95 → 105** ↑ (+10)
+  - 2 models: tier structure changed
+- NURGLINGS
+  - 3 models: **45 → 40** ↓ (-5)
+- PLAGUE DRONES
+  - 3 models: **110 → 100** ↓ (-10)
+  - 6 models: **220 → 200** ↓ (-20)
+- PLAGUE MARINES
+  - 5 models: **90 → 100** ↑ (+10)
+  - 10 models: **175 → 190** ↑ (+15)
+- PLAGUEBEARERS
+  - 10 models: **115 → 105** ↓ (-10)
+- POXWALKERS
+  - 20 models: **130 → 140** ↑ (+10)
+- ROTIGUS
+  - 1 model: **280 → 270** ↓ (-10)
+- TYPHUS
+  - 1 model: **90 → 105** ↑ (+15)
+- Detachments
+  - **CHAMPIONS OF CONTAGION**
+    - enhancement Cornucophagus: **35 → 20** ↓ (-15)
+  - **PARAGONS OF PUTRESCENCE**
+    - enhancement Host of the Hybridised Pox: **40 → 25** ↓ (-15)
+    - enhancement Rejuvenating Swarm: **20 → 30** ↑ (+10)
+
+### DEATHWATCH
+
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- APOTHECARY
+  - support: + VANGUARD VETERAN SQUAD
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- DEATHWATCH TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** HAMMERFALL BUNKER
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- LIBRARIAN IN PHOBOS ARMOUR
+  - 1 model: **75 → 85** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** MASTODON
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **260 → 270** ↑ (+10)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- **- REMOVED** VENERABLE DREADNOUGHT
+- **- REMOVED** VINDICATOR
+- **- REMOVED** WHIRLWIND
+- Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
+
+### DRUKHARI
+
+- ARCHON
+  - leader: - COURT OF THE ARCHON
+- **- REMOVED** BEASTMASTER
+- **- REMOVED** COURT OF THE ARCHON
+- DRAZHAR
+  - 1 model: **85 → 80** ↓ (-5)
+- **- REMOVED** GROTESQUES
+- HAND OF THE ARCHON
+  - 10 models: **115 → 110** ↓ (-5)
+- KABALITE WARRIORS
+  - 10 models: **110 → 100** ↓ (-10)
+- MANDRAKES
+  - 5 models: **80 → 75** ↓ (-5)
+  - 10 models: **160 → 150** ↓ (-10)
+- **- REMOVED** RAVEN STRIKE FIGHTER
+- RAZORWING JETFIGHTER
+  - 1 model: **170 → 155** ↓ (-15)
+- **- REMOVED** REAPER
+- SCOURGES WITH SHARDCARBINES
+  - 5 models: **75 → 70** ↓ (-5)
+- **- REMOVED** TANTALUS
+- **- REMOVED** URIEN RAKARTH
+- VOIDRAVEN BOMBER
+  - 1 model: **245 → 225** ↓ (-20)
+- Detachments
+  - **EXHIBITION OF SLAUGHTER**
+    - **- enhancement removed:** Periapt of Torments (was 20pts)
+    - **+ enhancement added:** Prelude Performer @ 20pts
+  - **REAPER’S WAGER**
+    - DP: **3 → 2**
 
 ### EMPEROR’S CHILDREN
 
+- CHAOS RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- DAEMON PRINCE OF SLAANESH WITH WINGS
+  - 1 model: **205 → 190** ↓ (-15)
+- DAEMONETTES
+  - 10 models: **100 → 90** ↓ (-10)
+- FIENDS
+  - 6 models: **190 → 180** ↓ (-10)
+- FULGRIM
+  - 1 model: **340 → 315** ↓ (-25)
+- HELDRAKE
+  - 1 model: **175 → 155** ↓ (-20)
+- INFRACTORS
+  - 5 models: **95 → 90** ↓ (-5)
+- NOISE MARINES
+  - 6 models: **160 → 150** ↓ (-10)
+
+### GENESTEALER CULTS
+
+- ABERRANTS
+  - 5 models: **140 → 150** ↑ (+10)
+  - 10 models: **280 → 300** ↑ (+20)
+- ABOMINANT
+  - 1 model: **85 → 95** ↑ (+10)
+- ATALAN JACKALS
+  - **- option removed:** 9 models (was 160pts)
+- BENEFICTUS
+  - leader: - ACOLYTE HYBRIDS WITH AUTOPISTOLS, - ACOLYTE HYBRIDS WITH HAND FLAMERS, - HYBRID METAMORPHS, - NEOPHYTE HYBRIDS
+  - support: + ACOLYTE HYBRIDS WITH AUTOPISTOLS, + ACOLYTE HYBRIDS WITH HAND FLAMERS, + HYBRID METAMORPHS, + NEOPHYTE HYBRIDS
+- PATRIARCH
+  - 1 model: **80 → 85** ↑ (+5)
+- PRIMUS
+  - 1 model: **60 → 75** ↑ (+15)
+- PURESTRAIN GENESTEALERS
+  - 5 models: **75 → 80** ↑ (+5)
+  - 10 models: **140 → 150** ↑ (+10)
+- **- REMOVED** TECTONIC FRAGDRILL
+
+### GREY KNIGHTS
+
+- **- REMOVED** BROTHER-CAPTAIN STERN
+- BROTHERHOOD CHAPLAIN
+  - 1 model: **70 → 60** ↓ (-10)
+- BROTHERHOOD LIBRARIAN
+  - 1 model: **95 → 85** ↓ (-10)
+- GRAND MASTER VOLDUS
+  - 1 model: **130 → 120** ↓ (-10)
+- **- REMOVED** GREY KNIGHTS DREADNOUGHT
+- **- REMOVED** GREY KNIGHTS RELIC RAZORBACK
+- **- REMOVED** KALDOR DRAIGO
+- NEMESIS DREADKNIGHT
+  - 1 model: **205 → 195** ↓ (-10)
+- PALADIN SQUAD
+  - 8 models: **385 → 370** ↓ (-15)
+  - 10 models: **490 → 460** ↓ (-30)
+- RAZORBACK
+  - 1 model: **75 → 80** ↑ (+5)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** SERVITORS
+
+### IMPERIAL AGENTS
+
+- CALLIDUS ASSASSIN
+  - 1 model: **100 → 90** ↓ (-10)
+- CULEXUS ASSASSIN
+  - 1 model: **85 → 75** ↓ (-10)
+- **- REMOVED** DAEMONHOST
+- **- REMOVED** DAMNED LEGIONNAIRES
+- **- REMOVED** DEATHWATCH TERMINATOR SQUAD
+- EVERSOR ASSASSIN
+  - 1 model: **100 → 90** ↓ (-10)
+- EXACTION SQUAD
+  - 11 models: **90 → 80** ↓ (-10)
+- **- REMOVED** FORTIS KILL TEAM
+- IMPERIAL NAVY BREACHERS
+  - 10 models: **90 → 80** ↓ (-10)
+- **- REMOVED** INDOMITOR KILL TEAM
+- **- REMOVED** INQUISITOR EISENHORN
+- **- REMOVED** INQUISITOR IN TERMINATOR ARMOUR
+- **- REMOVED** INQUISITOR KARAMAZOV
+- **- REMOVED** INQUISITOR OSTROMANDEUS
+- **- REMOVED** JANUS DRAIK
+- **- REMOVED** JOKAERO WEAPONSMITH
+- **- REMOVED** KILL TEAM CASSIUS
+- **- REMOVED** NEYAM SHAI MURAD
+- **- REMOVED** PROTEUS KILL TEAM
+- SISTERS OF BATTLE IMMOLATOR
+  - 1 model: **90 → 100** ↑ (+10)
+- SISTERS OF BATTLE SQUAD
+  - 10 models: **100 → 90** ↓ (-10)
+- **- REMOVED** SPECTRUS KILL TEAM
+- **- REMOVED** UR-025
+- **- REMOVED** VETERAN BIKE SQUAD
+- VIGILANT SQUAD
+  - 11 models: **85 → 75** ↓ (-10)
+- VINDICARE ASSASSIN
+  - 1 model: **110 → 100** ↓ (-10)
+- WATCH CAPTAIN ARTEMIS
+  - leader: - DEATHWATCH TERMINATOR SQUAD, - FORTIS KILL TEAM, - INDOMITOR KILL TEAM, - PROTEUS KILL TEAM, - SPECTRUS KILL TEAM
+- WATCH MASTER
+  - leader: - DEATHWATCH TERMINATOR SQUAD, - FORTIS KILL TEAM, - INDOMITOR KILL TEAM, - PROTEUS KILL TEAM, - SPECTRUS KILL TEAM
+
+### IMPERIAL KNIGHTS
+
+- KNIGHT CASTELLAN
+  - 1 model: **425 → 435** ↑ (+10)
+- KNIGHT VALIANT
+  - 1 model: **390 → 400** ↑ (+10)
 - Detachments
-  - **COURT OF THE PHOENICIAN**
-    - leader: - FLAWLESS BLADES
-    - **+ enhancement added:** LEADER: @ 0pts
+  - **QUESTORIS COMPANIONS**
+    - DP: **3 → 2**
+
+### LEAGUES OF VOTANN
+
+- KÂHL
+  - 1 model: **65 → 75** ↑ (+10)
+- ÛTHAR THE DESTINED
+  - 1 model: **100 → 80** ↓ (-20)
+- Detachments
+  - **HEARTHFYRE ARSENAL**
+    - enhancement Graviton Vault: **5 → 10** ↑ (+5)
+    - enhancement Mantle of Elders: **10 → 15** ↑ (+5)
+  - **PERSECUTION PROSPECT**
+    - enhancement Writ of Acquisition: **10 → 20** ↑ (+10)
 
 ### NECRONS
 
-- Detachments
-  - **CURSED LEGION**
-    - **+ enhancement added:** SUPPORT: @ 0pts
+- **- REMOVED** ANRAKYR THE TRAVELLER
+- **- REMOVED** CANOPTEK ACANTHRITES
+- CANOPTEK DOOMSTALKER
+  - 1 model: **130 → 125** ↓ (-5)
+- CANOPTEK SPYDERS
+  - 1 model: **65 → 60** ↓ (-5)
+  - 2 models: **110 → 100** ↓ (-10)
+- **- REMOVED** CANOPTEK TOMB SENTINEL
+- **- REMOVED** CANOPTEK TOMB STALKER
+- CHRONOMANCER
+  - 1 model: **70 → 60** ↓ (-10)
+- **- REMOVED** GAUSS PYLON
+- GEOMANCER
+  - 1 model: **75 → 65** ↓ (-10)
+- HEXMARK DESTROYER
+  - 1 model: **75 → 65** ↓ (-10)
+- IMMORTALS
+  - 10 models: **130 → 120** ↓ (-10)
+- **- REMOVED** LORD
+- NECRON WARRIORS
+  - 10 models: **85 → 80** ↓ (-5)
+  - 20 models: **190 → 180** ↓ (-10)
+- **- REMOVED** NEMESOR ZAHNDREKH
+- **- REMOVED** NIGHT SHROUD
+- **- REMOVED** SENTRY PYLONS
+- **- REMOVED** TESSERACT ARK
+- **- REMOVED** TOMB CITADEL WALLS
+- **- REMOVED** VARGARD OBYRON
 
 ### ORKS
 
+- BANNERNOB
+  - 1 model: **30 → 25** ↓ (-5)
+- BATTLEWAGON
+  - 1 model: **160 → 170** ↑ (+10)
+- BIG MEK
+  - leader: + LOOTAS
+- BIG MEK DAKKARIG
+  - 1 model: **160 → 165** ↑ (+5)
+- BIG MEK WITH SHOKK ATTACK GUN
+  - leader: + LOOTAS
+- **- REMOVED** BIG TRAKK
+- **- REMOVED** BOSS ZAGSTRUK
+- BREAKA BOYZ
+  - 6 models: **120 → 110** ↓ (-10)
+- **- REMOVED** BURNA BOYZ
+- GORKANAUT
+  - 1 model: **325 → 305** ↓ (-20)
+- GRETCHIN
+  - 20 models: **80 → 90** ↑ (+10)
+- **- REMOVED** GROT MEGA-TANK
+- **- REMOVED** GROT TANKS
+- **- REMOVED** KAPTIN BADRUKK
+- KILL RIG
+  - 1 model: **175 → 185** ↑ (+10)
+- **- REMOVED** KILL TANK
+- KILLA KANS
+  - 6 models: **275 → 285** ↑ (+10)
+- KOMMANDOS
+  - 10 models: **125 → 115** ↓ (-10)
+- **- REMOVED** LIFTA WAGON
+- **- REMOVED** LOOTAS
+- **- REMOVED** MAD DOK GROTSNIK
+- MEK
+  - 1 model: **55 → 65** ↑ (+10)
+  - support: + LOOTAS
+- **- REMOVED** MEKBOY WORKSHOP
+- MORKANAUT
+  - 1 model: **345 → 325** ↓ (-20)
+- NAZDREG
+  - 1 model: **165 → 175** ↑ (+10)
+- NOBZ
+  - 5 models: **115 → 110** ↓ (-5)
+  - 10 models: **230 → 220** ↓ (-10)
+- PAINBOY
+  - support: + BURNA BOYZ, + LOOTAS
+- SQUIGHOG BOYZ
+  - 4 models: **130 → 120** ↓ (-10)
+  - 8 models: **260 → 240** ↓ (-20)
+- STORMBOYZ
+  - 5 models: **70 → 65** ↓ (-5)
+  - 10 models: **140 → 130** ↓ (-10)
+- TANKBUSTAS
+  - 6 models: **160 → 170** ↑ (+10)
+- TRUKK
+  - 1 model: **60 → 70** ↑ (+10)
+- **- REMOVED** WARBOSS ON WARBIKE
 - Detachments
-  - **TAKTIKAL BRIGADE**
-    - leader: - KOMMANDOS
-    - **+ enhancement added:** LEADER: @ 0pts
+  - **BLITZ BRIGADE**
+    - enhancement Targetin’ Gizmos: **25 → 35** ↑ (+10)
   - **WRECKAS**
-    - leader: - FLASH GITZ
-    - **+ enhancement added:** LEADER: @ 0pts
+    - enhancement Kaptin’s Hat: **25 → 35** ↑ (+10)
+
+### SPACE MARINES
+
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- APOTHECARY
+  - support: + VANGUARD VETERAN SQUAD
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- CAANOK VAR
+  - 1 model: **100 → 110** ↑ (+10)
+- CAPTAIN ON BIKE
+  - leader: - BIKE SQUAD, - COMPANY VETERANS ON BIKES
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** HAMMERFALL BUNKER
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- IRON FATHER FEIRROS
+  - 1 model: **85 → 105** ↑ (+20)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- KAIUS KONORIUS
+  - support: + VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- LIBRARIAN IN PHOBOS ARMOUR
+  - 1 model: **75 → 85** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- MARNEUS CALGAR
+  - 1 model: **180 → 200** ↑ (+20)
+- **- REMOVED** MASTODON
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **260 → 270** ↑ (+10)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- ROBOUTE GUILLIMAN
+  - 1 model: **415 → 430** ↑ (+15)
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- TERMINATOR ASSAULT SQUAD
+  - 10 models: **340 → 360** ↑ (+20)
+- TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- **- REMOVED** VENERABLE DREADNOUGHT
+- **- REMOVED** VINDICATOR
+- VULKAN HE’STAN
+  - leader: + STERNGUARD VETERAN SQUAD
+- WARDENS OF ULTRAMAR
+  - 6 models: **115 → 135** ↑ (+20)
+- **- REMOVED** WHIRLWIND
+- Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
 
 ### SPACE WOLVES
 
+- AGGRESSOR SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- ANCIENT
+  - support: - VANGUARD VETERAN SQUAD
+- ANCIENT IN TERMINATOR ARMOUR
+  - 1 model: **75 → 95** ↑ (+20)
+- ASSAULT INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 160** ↓ (-10)
+- ASSAULT INTERCESSORS WITH JUMP PACKS
+  - 5 models: **95 → 90** ↓ (-5)
+  - 10 models: **190 → 180** ↓ (-10)
+- BLADEGUARD VETERAN SQUAD
+  - 3 models: **90 → 95** ↑ (+5)
+  - 6 models: **180 → 190** ↑ (+10)
+- **- REMOVED** CANIS WOLFBORN
+- **- REMOVED** CENTURION ASSAULT SQUAD
+- **- REMOVED** CENTURION DEVASTATOR SQUAD
+- **- REMOVED** CERBERUS
+- CHAPLAIN ON BIKE
+  - 1 model: **75 → 85** ↑ (+10)
+- COMPANY HEROES
+  - 4 models: **125 → 135** ↑ (+10)
+- **- REMOVED** CYBERWOLF
+- **+ NEW** DAMNED LEGIONNAIRES: 10 models @ 165pts
+- **- REMOVED** DREADNOUGHT
+- ELIMINATOR SQUAD
+  - 3 models: tier structure changed
+- ERADICATOR SQUAD WITH MELTA RIFLES
+  - 3 models: **100 → 110** ↑ (+10)
+- **- REMOVED** FALCHION
+- **- REMOVED** HAMMERFALL BUNKER
+- **- REMOVED** HARALD DEATHWOLF
+- **- REMOVED** HOUNDS OF MORKAI
+- IMPULSOR
+  - 1 model: **70 → 90** ↑ (+20)
+- INCURSOR SQUAD
+  - 5 models: **90 → 95** ↑ (+5)
+- INTERCESSOR SQUAD
+  - 5 models: **85 → 80** ↓ (-5)
+  - 10 models: **170 → 150** ↓ (-20)
+- INVICTOR TACTICAL WARSUIT
+  - 1 model: **135 → 145** ↑ (+10)
+- JUDICIAR
+  - support: - VANGUARD VETERAN SQUAD
+- **- REMOVED** KRATOS
+- **- REMOVED** KROM DRAGONGAZE
+- LAND RAIDER CRUSADER
+  - 1 model: **230 → 220** ↓ (-10)
+- **- REMOVED** LAND RAIDER EXCELSIOR
+- LAND RAIDER REDEEMER
+  - 1 model: **245 → 260** ↑ (+15)
+- LAND SPEEDER
+  - 1 model: **105 → 115** ↑ (+10)
+- LIBRARIAN IN PHOBOS ARMOUR
+  - 1 model: **75 → 85** ↑ (+10)
+- LIEUTENANT
+  - support: - VANGUARD VETERAN SQUAD
+- LOGAN GRIMNAR
+  - 1 model: **150 → 170** ↑ (+20)
+- **- REMOVED** LOGAN GRIMNAR ON STORMRIDER
+- **- REMOVED** LONG FANGS
+- **- REMOVED** LUKAS THE TRICKSTER
+- **- REMOVED** MASTODON
+- OUTRIDER SQUAD
+  - 3 models: **80 → 90** ↑ (+10)
+  - 6 models: **160 → 180** ↑ (+20)
+- **- REMOVED** PREDATOR ANNIHILATOR
+- **- REMOVED** PREDATOR DESTRUCTOR
+- **- REMOVED** RAPIER CARRIER
+- **- REMOVED** RAZORBACK
+- REDEMPTOR DREADNOUGHT
+  - 1 model: **170 → 180** ↑ (+10)
+- **- REMOVED** RELIC RAZORBACK
+- REPULSOR
+  - 1 model: **190 → 200** ↑ (+10)
+- REPULSOR EXECUTIONER
+  - 1 model: **260 → 270** ↑ (+10)
+- RHINO
+  - 1 model: **70 → 75** ↑ (+5)
+- **- REMOVED** RHINO PRIMARIS
+- **- REMOVED** SCOUT BIKE SQUAD
+- **- REMOVED** SICARAN
+- **- REMOVED** SKYCLAWS
+- STORM SPEEDER HAMMERSTRIKE
+  - 1 model: tier structure changed
+- STORM SPEEDER THUNDERSTRIKE
+  - 1 model: **140 → 155** ↑ (+15)
+- **- REMOVED** STORMFANG GUNSHIP
+- **- REMOVED** STORMHAWK INTERCEPTOR
+- **- REMOVED** STORMRAVEN GUNSHIP
+- **- REMOVED** STORMTALON GUNSHIP
+- **- REMOVED** STORMWOLF
+- **- REMOVED** TARANTULA AIR DEFENCE BATTERY
+- **- REMOVED** TARANTULA SENTRY BATTERY
+- TECHMARINE
+  - leader: + VANGUARD VETERAN SQUAD
+- TERMINATOR ASSAULT SQUAD
+  - 10 models: **340 → 360** ↑ (+20)
+- TERMINATOR SQUAD
+  - 10 models: **380 → 400** ↑ (+20)
+- **- REMOVED** TERRAX-PATTERN TERMITE
+- THUNDERWOLF CAVALRY
+  - 6 models: **230 → 240** ↑ (+10)
+- **- REMOVED** TYPHON
+- **- REMOVED** VANGUARD VETERAN SQUAD
+- VANGUARD VETERAN SQUAD WITH JUMP PACKS
+  - 5 models: **110 → 100** ↓ (-10)
+  - 10 models: **220 → 210** ↓ (-10)
+- VENERABLE DREADNOUGHT
+  - 1 model: **130 → 140** ↑ (+10)
+- **- REMOVED** VINDICATOR
+- **- REMOVED** WHIRLWIND
+- **- REMOVED** WOLF GUARD
+- **- REMOVED** WOLF GUARD BATTLE LEADER IN TERMINATOR ARMOUR
+- **- REMOVED** WOLF GUARD BATTLE LEADER ON THUNDERWOLF
+- **- REMOVED** WOLF GUARD PACK LEADER
+- **- REMOVED** WOLF GUARD PACK LEADER IN TERMINATOR ARMOUR
+- **- REMOVED** WOLF GUARD PACK LEADER WITH JUMP PACK
+- WOLF GUARD TERMINATORS
+  - 10 models: **365 → 385** ↑ (+20)
+- **- REMOVED** WOLF LORD ON THUNDERWOLF
+- WULFEN WITH STORM SHIELDS
+  - 5 models: **125 → 130** ↑ (+5)
+  - 10 models: **250 → 275** ↑ (+25)
 - Detachments
+  - **ASSAULT BRETHREN**
+    - enhancement Furious Assault: **10 → 15** ↑ (+5)
+    - enhancement Imperium’s Sword: **20 → 30** ↑ (+10)
   - **SAGA OF THE BEASTSLAYER**
-    - leader: - WULFEN, - WULFEN WITH STORM SHIELDS
-    - **+ enhancement added:** LEADER: @ 0pts
+    - enhancement Wolf-Touched: **15 → 25** ↑ (+10)
+
+### T’AU EMPIRE
+
+- **- REMOVED** AUN’SHI
+- **- REMOVED** AUN’VA
+- **- REMOVED** BARRACUDA
+- CADRE FIREBLADE
+  - 1 model: **50 → 40** ↓ (-10)
+- COMMANDER FARSIGHT
+  - leader: - CRISIS BATTLESUITS
+- COMMANDER IN COLDSTAR BATTLESUIT
+  - leader: - CRISIS BATTLESUITS
+- **- REMOVED** COMMANDER IN CRISIS BATTLESUIT
+- COMMANDER IN ENFORCER BATTLESUIT
+  - leader: - CRISIS BATTLESUITS
+- **- REMOVED** CRISIS BATTLESUITS
+- **- REMOVED** DRONE SENTRY TURRET
+- ETHEREAL
+  - 1 model: **50 → 40** ↓ (-10)
+- **- REMOVED** GREAT KNARLOC
+- **- REMOVED** HEAVY GUN DRONES
+- **- REMOVED** KNARLOC RIDERS
+- **- REMOVED** LONGSTRIKE
+- **- REMOVED** ORCA DROPSHIP
+- **- REMOVED** REMORA STEALTH DRONES
+- **- REMOVED** REMOTE SENSOR TOWER
+- RIPTIDE BATTLESUIT
+  - 1 model: **190 → 180** ↓ (-10)
+- **- REMOVED** R’VARNA BATTLESUIT
+- **- REMOVED** SHAS’O R’ALAI
+- STORMSURGE
+  - 1 model: **375 → 360** ↓ (-15)
+- STRIKE TEAM
+  - 10 models: **70 → 65** ↓ (-5)
+- **- REMOVED** TETRAS
+- THE TWIN LANCE
+  - 2 models: **240 → 250** ↑ (+10)
+- **- REMOVED** TX42 PIRANHA
+- **- REMOVED** XV9 HAZARD BATTLESUITS
+- **- REMOVED** Y’VAHRA BATTLESUIT
 
 ### THOUSAND SONS
 
+- AHRIMAN
+  - 1 model: **105 → 95** ↓ (-10)
+- CHAOS VINDICATOR
+  - 1 model: **185 → 175** ↓ (-10)
+- DAEMON PRINCE OF TZEENTCH
+  - 1 model: **170 → 185** ↑ (+15)
+- DAEMON PRINCE OF TZEENTCH WITH WINGS
+  - 1 model: **170 → 160** ↓ (-10)
+- EXALTED SORCERER ON DISC OF TZEENTCH
+  - 1 model: **95 → 85** ↓ (-10)
+- HELBRUTE
+  - 1 model: **110 → 100** ↓ (-10)
+- HELDRAKE
+  - 1 model: **175 → 160** ↓ (-15)
+- INFERNAL MASTER
+  - 1 model: **105 → 100** ↓ (-5)
+- KAIROS FATEWEAVER
+  - 1 model: **305 → 285** ↓ (-20)
+- LORD OF CHANGE
+  - 1 model: **320 → 310** ↓ (-10)
+- MAGNUS THE RED
+  - 1 model: **455 → 440** ↓ (-15)
+- PINK HORRORS
+  - 10 models: **115 → 105** ↓ (-10)
+- RUBRIC MARINES
+  - 5 models: **115 → 105** ↓ (-10)
+  - 10 models: **210 → 190** ↓ (-20)
+- SCARAB OCCULT TERMINATORS
+  - 5 models: **200 → 190** ↓ (-10)
+- SORCERER
+  - 1 model: **100 → 95** ↓ (-5)
 - Detachments
+  - **CHANGEHOST OF DECEIT**
+    - enhancement Diabolic Savant: **20 → 15** ↓ (-5)
+  - **GRAND COVEN**
+    - role: DISRUPTION → PRIORITY ASSETS
+    - enhancement Lord of Forbidden Lore: **20 → 15** ↓ (-5)
+  - **HEXWARP THRALLBAND**
+    - DP: **3 → 2**
+  - **RITUAL OF REGENERATION**
+    - role: TAKE AND HOLD → PRIORITY ASSETS
+    - tags: + UNIQUE: RUBRICAE
+    - enhancement Curse of Life: **20 → 30** ↑ (+10)
+  - **RUBRICAE PHALANX**
+    - DP: **3 → 2**
+    - tags: + UNIQUE: RUBRICAE
+    - enhancement Stave Abominus: **20 → 15** ↓ (-5)
+  - **SERVANTS OF CHANGE**
+    - tags: - UNIQUE: MUTANT
   - **WARPMELD PACT**
-    - leader: - TZAANGORS
-    - **+ enhancement added:** LEADER: @ 0pts
+    - tags: - UNIQUE: MUTANT
+
+### TYRANIDS
+
+- **- REMOVED** BARBED HIERODULE
+- BROODLORD
+  - 1 model: **80 → 85** ↑ (+5)
+- **- REMOVED** DIMACHAERON
+- EXOCRINE
+  - 1 model: **135 → 145** ↑ (+10)
+- GENESTEALERS
+  - 5 models: **75 → 80** ↑ (+5)
+  - 10 models: **140 → 150** ↑ (+10)
+- HARPY
+  - 1 model: **185 → 175** ↓ (-10)
+- **- REMOVED** MALANTHROPE
+- NORN ASSIMILATOR
+  - 1 model: tier structure changed
+- NORN EMISSARY
+  - 1 model: tier structure changed
+- OLD ONE EYE
+  - 1 model: **130 → 140** ↑ (+10)
+- **- REMOVED** SCYTHED HIERODULE
+- **- REMOVED** SKY-SLASHER SWARMS
+- VENOMTHROPES
+  - 3 models: **55 → 85** ↑ (+30)
+  - 6 models: **110 → 140** ↑ (+30)
+- Detachments
+  - **CRUSHER STAMPEDE**
+    - **+ enhancement added:** Enhanced Senses @ 10pts
+    - **- enhancement removed:** Null Nodules (was 10pts)
+  - **UNENDING SWARM**
+    - DP: **2 → 1**
 
 ### WORLD EATERS
 
-- Detachments
-  - **CULT OF BLOOD**
-    - leader: - GOREMONGERS, - JAKHALS
-    - **+ enhancement added:** LEADER: @ 0pts
-  - **KHORNE DAEMONKIN**
-    - leader: - BLOODCRUSHERS, - FLESH HOUNDS
-    - **+ enhancement added:** LEADER: @ 0pts
+- ANGRON
+  - 1 model: **330 → 350** ↑ (+20)
+- BLOODTHIRSTER
+  - 1 model: **320 → 310** ↓ (-10)
+- CHAOS RHINO
+  - 1 model: **75 → 80** ↑ (+5)
+- DAEMON PRINCE OF KHORNE
+  - 1 model: **200 → 180** ↓ (-20)
+- EXALTED EIGHTBOUND
+  - 3 models: **130 → 135** ↑ (+5)
+  - 6 models: **260 → 270** ↑ (+10)
+- FORGEFIEND
+  - 1 model: **140 → 150** ↑ (+10)
+- HELDRAKE
+  - 1 model: **175 → 155** ↓ (-20)
+- KHORNE BERZERKERS
+  - 10 models: **170 → 180** ↑ (+10)
+  - 20 models: **330 → 340** ↑ (+10)
+- LORD ON JUGGERNAUT
+  - 1 model: **95 → 105** ↑ (+10)

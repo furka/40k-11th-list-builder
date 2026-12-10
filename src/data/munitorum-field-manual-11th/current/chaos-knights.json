@@ -1,6 +1,6 @@
 {
   "faction": "CHAOS KNIGHTS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "BASTIONS OF TYRANNY",
@@ -136,7 +136,7 @@
         },
         {
           "name": "Blasphemous Engine",
-          "points": 35
+          "points": 25
         },
         {
           "name": "Fleshmetal Fusion",
@@ -160,11 +160,11 @@
       "enhancements": [
         {
           "name": "Blade of Celerity",
-          "points": 35
+          "points": 25
         },
         {
           "name": "Blessing of the Dark Master",
-          "points": 20
+          "points": 30
         },
         {
           "name": "Mirror of Fates",
@@ -196,7 +196,7 @@
       "enhancements": [
         {
           "name": "Malevolent Heraldry",
-          "points": 30
+          "points": 20
         },
         {
           "name": "Nightmare’s Master",
@@ -521,12 +521,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 390,
+              "points": 400,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 410
+              "points": 420
             }
           ]
         }

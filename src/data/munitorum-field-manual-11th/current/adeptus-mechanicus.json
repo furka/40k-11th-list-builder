@@ -1,6 +1,6 @@
 {
   "faction": "ADEPTUS MECHANICUS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "COHORT ACQUISITUS",
@@ -47,7 +47,7 @@
         },
         {
           "name": "Necromechanic",
-          "points": 20
+          "points": 40
         }
       ]
     },
@@ -327,7 +327,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 220
+              "points": 245
             }
           ]
         }
@@ -344,7 +344,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 60
+              "points": 50
             }
           ]
         },
@@ -354,7 +354,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 120
+              "points": 100
             }
           ]
         }
@@ -392,7 +392,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 65
+              "points": 55
             }
           ]
         },
@@ -402,7 +402,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 110
             }
           ]
         }
@@ -419,12 +419,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 90,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 115
+              "points": 105
             }
           ]
         }
@@ -463,12 +463,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80,
+              "points": 85,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 95
+              "points": 100
             }
           ]
         },
@@ -478,12 +478,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 170,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 175
+              "points": 185
             }
           ]
         },
@@ -493,12 +493,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 250,
+              "points": 265,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 265
+              "points": 280
             }
           ]
         }
@@ -506,7 +506,7 @@
       "wargearOptions": [
         {
           "name": "Twin Cognis Lascannon",
-          "points": 10
+          "points": 5
         }
       ]
     },
@@ -536,12 +536,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 300,
+              "points": 320,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 330
+              "points": 350
             }
           ]
         }
@@ -558,7 +558,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140
+              "points": 130
             }
           ]
         },
@@ -568,7 +568,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 290
+              "points": 260
             }
           ]
         }
@@ -612,7 +612,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 150
+              "points": 160
             }
           ]
         }
@@ -849,8 +849,6 @@
         "attachesTo": [
           "HASTARII EXTERMINATORS",
           "HASTARII FUSILIERS",
-          "SECUTARII HOPLITES",
-          "SECUTARII PELTASTS",
           "SKITARII RANGERS",
           "SKITARII VANGUARD"
         ]
@@ -862,7 +860,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 35
+              "points": 30
             }
           ]
         }
@@ -896,7 +894,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 80
             }
           ]
         }
@@ -913,7 +911,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160
+              "points": 170
             }
           ]
         }
@@ -958,7 +956,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 55
+              "points": 50
             }
           ]
         },
@@ -968,7 +966,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95
+              "points": 90
             }
           ]
         },
@@ -978,7 +976,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140
+              "points": 130
             }
           ]
         }
@@ -1049,8 +1047,6 @@
           "HASTARII FUSILIERS",
           "KATAPHRON BREACHERS",
           "KATAPHRON DESTROYERS",
-          "SECUTARII HOPLITES",
-          "SECUTARII PELTASTS",
           "SERVITOR BATTLECLADE",
           "SKITARII RANGERS",
           "SKITARII VANGUARD"
@@ -1079,8 +1075,6 @@
           "HASTARII FUSILIERS",
           "KATAPHRON BREACHERS",
           "KATAPHRON DESTROYERS",
-          "SECUTARII HOPLITES",
-          "SECUTARII PELTASTS",
           "SERVITOR BATTLECLADE",
           "SKITARII RANGERS",
           "SKITARII VANGUARD"
@@ -1108,8 +1102,6 @@
           "FULGURITE ELECTRO-PRIESTS",
           "KATAPHRON BREACHERS",
           "KATAPHRON DESTROYERS",
-          "SECUTARII HOPLITES",
-          "SECUTARII PELTASTS",
           "SKITARII RANGERS",
           "SKITARII VANGUARD"
         ]
@@ -1122,7 +1114,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 55
+              "points": 65
             }
           ]
         }
@@ -1138,8 +1130,6 @@
           "HASTARII FUSILIERS",
           "KATAPHRON BREACHERS",
           "KATAPHRON DESTROYERS",
-          "SECUTARII HOPLITES",
-          "SECUTARII PELTASTS",
           "SERVITOR BATTLECLADE",
           "SKITARII RANGERS",
           "SKITARII VANGUARD"
@@ -1170,103 +1160,11 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 180
+              "points": 205
             }
           ]
         }
       ]
-    },
-    {
-      "name": "SECUTARII HOPLITES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SECUTARII PELTASTS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 100
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TERRAX-PATTERN TERMITE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "X-101",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 40
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

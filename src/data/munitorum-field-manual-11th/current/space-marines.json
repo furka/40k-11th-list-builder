@@ -1,6 +1,6 @@
 {
   "faction": "SPACE MARINES",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ASSAULT BRETHREN",
@@ -16,12 +16,12 @@
       "enhancements": [
         {
           "name": "Furious Assault",
-          "points": 10,
+          "points": 15,
           "nonCharacterOnly": true
         },
         {
           "name": "Imperium’s Sword",
-          "points": 20
+          "points": 30
         }
       ]
     },
@@ -542,7 +542,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90
+              "points": 95
             }
           ]
         },
@@ -552,7 +552,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 180
+              "points": 190
             }
           ]
         }
@@ -574,8 +574,7 @@
           "INNER CIRCLE COMPANIONS",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "SWORD BRETHREN SQUAD",
-          "VANGUARD VETERAN SQUAD"
+          "SWORD BRETHREN SQUAD"
         ]
       },
       "sizes": [
@@ -611,7 +610,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75
+              "points": 95
             }
           ]
         }
@@ -635,7 +634,8 @@
           "INNER CIRCLE COMPANIONS",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "SWORD BRETHREN SQUAD"
+          "SWORD BRETHREN SQUAD",
+          "VANGUARD VETERAN SQUAD"
         ]
       },
       "sizes": [
@@ -687,7 +687,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -697,7 +697,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170
+              "points": 160
             }
           ]
         }
@@ -714,12 +714,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 95,
+              "points": 90,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 105
+              "points": 100
             }
           ]
         },
@@ -729,12 +729,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 200
+              "points": 190
             }
           ]
         }
@@ -816,12 +816,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 95,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 110
+              "points": 115
             }
           ]
         },
@@ -831,12 +831,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 180,
+              "points": 190,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 200
+              "points": 210
             }
           ]
         }
@@ -982,8 +982,6 @@
       "name": "CAPTAIN ON BIKE",
       "leader": {
         "attachesTo": [
-          "BIKE SQUAD",
-          "COMPANY VETERANS ON BIKES",
           "OUTRIDER SQUAD",
           "RAVENWING BLACK KNIGHTS"
         ]
@@ -1102,7 +1100,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75
+              "points": 85,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 95
             }
           ]
         }
@@ -1143,12 +1146,34 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 125,
-              "maxCount": 2
+              "points": 135,
+              "maxCount": 1
             },
             {
-              "minCount": 3,
-              "points": 145
+              "minCount": 2,
+              "points": 155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAMNED LEGIONNAIRES",
+      "leader": null,
+      "support": null,
+      "sizes": [
+        {
+          "name": "10 models",
+          "models": 10,
+          "tiers": [
+            {
+              "minCount": 1,
+              "points": 165,
+              "maxCount": 1
+            },
+            {
+              "minCount": 2,
+              "points": 180
             }
           ]
         }
@@ -1215,9 +1240,20 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 85,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 95
             }
           ]
+        }
+      ],
+      "wargearOptions": [
+        {
+          "name": "Las Fusil",
+          "points": 5
         }
       ]
     },
@@ -1269,12 +1305,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100,
+              "points": 110,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 120
+              "points": 130
             }
           ]
         },
@@ -1463,12 +1499,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70,
+              "points": 90,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 80
+              "points": 100
             }
           ]
         }
@@ -1477,6 +1513,14 @@
         {
           "name": "Orbital Comms Array",
           "points": 10
+        },
+        {
+          "name": "Bellicatus Missile Array",
+          "points": 5
+        },
+        {
+          "name": "Ironhail Skytalon Array",
+          "points": 5
         }
       ]
     },
@@ -1528,12 +1572,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 90,
+              "points": 95,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 100
+              "points": 105
             }
           ]
         },
@@ -1629,7 +1673,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -1639,7 +1683,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170
+              "points": 150
             }
           ]
         }
@@ -1699,12 +1743,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135,
+              "points": 145,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 160
             }
           ]
         }
@@ -1725,8 +1769,7 @@
           "INNER CIRCLE COMPANIONS",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "SWORD BRETHREN SQUAD",
-          "VANGUARD VETERAN SQUAD"
+          "SWORD BRETHREN SQUAD"
         ]
       },
       "sizes": [
@@ -1775,12 +1818,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 230,
+              "points": 220,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 250
+              "points": 240
             }
           ]
         }
@@ -1797,12 +1840,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 245,
+              "points": 260,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 265
+              "points": 280
             }
           ]
         }
@@ -1819,7 +1862,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 105
+              "points": 115,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 125
             }
           ]
         }
@@ -1877,7 +1925,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75
+              "points": 85,
+              "maxCount": 2
+            },
+            {
+              "minCount": 3,
+              "points": 95
             }
           ]
         }
@@ -1927,8 +1980,7 @@
           "INNER CIRCLE COMPANIONS",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "SWORD BRETHREN SQUAD",
-          "VANGUARD VETERAN SQUAD"
+          "SWORD BRETHREN SQUAD"
         ]
       },
       "sizes": [
@@ -1998,7 +2050,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80
+              "points": 90
             }
           ]
         },
@@ -2008,7 +2060,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160
+              "points": 180
             }
           ]
         }
@@ -2025,12 +2077,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 170,
+              "points": 180,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 190
+              "points": 200
             }
           ]
         }
@@ -2080,12 +2132,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190,
+              "points": 200,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 210
+              "points": 220
             }
           ]
         }
@@ -2102,12 +2154,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 260,
+              "points": 270,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 280
+              "points": 290
             }
           ]
         }
@@ -2130,12 +2182,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70,
+              "points": 75,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 80
+              "points": 85
             }
           ]
         }
@@ -2243,7 +2295,7 @@
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 155
             }
           ]
         }
@@ -2260,12 +2312,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140,
+              "points": 155,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 170
             }
           ]
         }
@@ -2281,7 +2333,8 @@
           "DESOLATION SQUAD",
           "FORTIS KILL TEAM",
           "INTERCESSOR SQUAD",
-          "SWORD BRETHREN SQUAD"
+          "SWORD BRETHREN SQUAD",
+          "VANGUARD VETERAN SQUAD"
         ]
       },
       "support": null,
@@ -2324,12 +2377,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 340,
+              "points": 360,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 380
+              "points": 400
             }
           ]
         }
@@ -2337,7 +2390,7 @@
       "wargearOptions": [
         {
           "name": "Storm Shield",
-          "points": 5
+          "points": 10
         }
       ]
     },
@@ -2367,17 +2420,21 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 380,
+              "points": 400,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 420
+              "points": 440
             }
           ]
         }
       ],
       "wargearOptions": [
+        {
+          "name": "Chainfist",
+          "points": 5
+        },
         {
           "name": "Cyclone Missile Launcher",
           "points": 10
@@ -2417,12 +2474,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110,
+              "points": 100,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 130
+              "points": 120
             }
           ]
         },
@@ -2432,12 +2489,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 220,
+              "points": 210,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 240
+              "points": 230
             }
           ]
         }
@@ -2505,7 +2562,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 100
+              "points": 110
             }
           ]
         }
@@ -2529,7 +2586,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 105
             }
           ]
         }
@@ -2571,6 +2628,7 @@
           "COMPANY HEROES",
           "ERADICATOR SQUAD WITH MELTA RIFLES",
           "INFERNUS SQUAD",
+          "STERNGUARD VETERAN SQUAD",
           "VANGUARD VETERAN SQUAD"
         ]
       },
@@ -2714,6 +2772,7 @@
           "ASSAULT INTERCESSOR SQUAD",
           "BLADEGUARD VETERAN SQUAD",
           "STERNGUARD VETERAN SQUAD",
+          "VANGUARD VETERAN SQUAD",
           "VICTRIX HONOUR GUARD"
         ]
       },
@@ -2758,7 +2817,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 180
+              "points": 200
             }
           ]
         }
@@ -2775,7 +2834,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 415
+              "points": 430
             }
           ]
         }
@@ -2843,7 +2902,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115
+              "points": 135
             }
           ]
         }
@@ -2895,595 +2954,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "CENTURION ASSAULT SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 150
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 300
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CENTURION DEVASTATOR SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 175
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 350
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CERBERUS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 270
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DREADNOUGHT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 135
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "FALCHION",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 420
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "HAMMERFALL BUNKER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 175
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KRATOS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 240
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "LAND RAIDER EXCELSIOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 250
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MASTODON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 540
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PREDATOR ANNIHILATOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 135,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 145
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "PREDATOR DESTRUCTOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 140,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 150
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RAPIER CARRIER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RAZORBACK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RELIC RAZORBACK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 105
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "RHINO PRIMARIS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SCOUT BIKE SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 75
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 150
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SICARAN",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STORMHAWK INTERCEPTOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 155
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STORMRAVEN GUNSHIP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 280,
-              "maxCount": 1
-            },
-            {
-              "minCount": 2,
-              "points": 300
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "STORMTALON GUNSHIP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 165
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TARANTULA AIR DEFENCE BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 70
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TARANTULA SENTRY BATTERY",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 30
-            }
-          ]
-        },
-        {
-          "name": "2 models",
-          "models": 2,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TERRAX-PATTERN TERMITE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TYPHON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 320
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VANGUARD VETERAN SQUAD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 240
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VENERABLE DREADNOUGHT",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 165
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VINDICATOR",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 185,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "WHIRLWIND",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 175,
-              "maxCount": 1
-            },
-            {
-              "minCount": 2,
-              "points": 195
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

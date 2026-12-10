@@ -1,6 +1,6 @@
 {
   "faction": "TYRANIDS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "AMBUSH PREDATORS",
@@ -63,16 +63,17 @@
       "tags": [],
       "enhancements": [
         {
+          "name": "Enhanced Senses",
+          "points": 10,
+          "nonCharacterOnly": true
+        },
+        {
           "name": "Enraged Reserves",
           "points": 20
         },
         {
           "name": "Monstrous Nemesis",
           "points": 25
-        },
-        {
-          "name": "Null Nodules",
-          "points": 10
         },
         {
           "name": "Ominous Presence",
@@ -188,7 +189,7 @@
     },
     {
       "name": "UNENDING SWARM",
-      "dp": 2,
+      "dp": 1,
       "role": {
         "name": "TAKE AND HOLD",
         "color": "#2E6B3E"
@@ -343,7 +344,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80
+              "points": 85
             }
           ]
         }
@@ -373,6 +374,12 @@
               "points": 180
             }
           ]
+        }
+      ],
+      "wargearOptions": [
+        {
+          "name": "Heavy Venom Cannon",
+          "points": 5
         }
       ]
     },
@@ -404,12 +411,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 135,
+              "points": 145,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 145
+              "points": 155
             }
           ]
         }
@@ -453,12 +460,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
+              "points": 80,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 85
+              "points": 90
             }
           ]
         },
@@ -468,12 +475,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 160
             }
           ]
         }
@@ -490,7 +497,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 185
+              "points": 175
             }
           ]
         }
@@ -634,6 +641,12 @@
               "points": 195
             }
           ]
+        }
+      ],
+      "wargearOptions": [
+        {
+          "name": "Heavy Venom Cannon",
+          "points": 10
         }
       ]
     },
@@ -861,7 +874,7 @@
             },
             {
               "minCount": 2,
-              "points": 270
+              "points": 290
             }
           ]
         }
@@ -883,7 +896,7 @@
             },
             {
               "minCount": 2,
-              "points": 270
+              "points": 280
             }
           ]
         }
@@ -904,7 +917,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 140
             }
           ]
         }
@@ -1407,7 +1420,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 55
+              "points": 85
             }
           ]
         },
@@ -1417,7 +1430,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 140
             }
           ]
         }
@@ -1516,100 +1529,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "BARBED HIERODULE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 340
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "DIMACHAERON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 200
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MALANTHROPE",
-      "leader": {
-        "attachesTo": [
-          "VENOMTHROPES"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 75
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SCYTHED HIERODULE",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 330
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SKY-SLASHER SWARMS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 60
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

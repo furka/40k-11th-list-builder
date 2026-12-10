@@ -1,6 +1,6 @@
 {
   "faction": "GENESTEALER CULTS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "BIOSANCTIC BROODSURGE",
@@ -249,12 +249,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 160
             }
           ]
         },
@@ -264,12 +264,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 280,
+              "points": 300,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 290
+              "points": 310
             }
           ]
         }
@@ -290,12 +290,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85,
+              "points": 95,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 95
+              "points": 105
             }
           ]
         }
@@ -456,27 +456,13 @@
               "points": 160
             }
           ]
-        },
-        {
-          "name": "9 models",
-          "models": 9,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 160,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 170
-            }
-          ]
         }
       ]
     },
     {
       "name": "BENEFICTUS",
-      "leader": {
+      "leader": null,
+      "support": {
         "attachesTo": [
           "ACOLYTE HYBRIDS WITH AUTOPISTOLS",
           "ACOLYTE HYBRIDS WITH HAND FLAMERS",
@@ -484,7 +470,6 @@
           "NEOPHYTE HYBRIDS"
         ]
       },
-      "support": null,
       "sizes": [
         {
           "name": "1 model",
@@ -780,7 +765,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80
+              "points": 85
             }
           ]
         }
@@ -804,7 +789,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 60
+              "points": 75
             }
           ]
         }
@@ -821,12 +806,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75,
+              "points": 80,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 85
+              "points": 90
             }
           ]
         },
@@ -836,12 +821,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140,
+              "points": 150,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 150
+              "points": 160
             }
           ]
         }
@@ -885,24 +870,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "TECTONIC FRAGDRILL",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 125
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

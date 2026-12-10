@@ -1,6 +1,6 @@
 {
   "faction": "NECRONS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "ANNIHILATION LEGION",
@@ -361,7 +361,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 125
             }
           ]
         }
@@ -439,7 +439,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 65
+              "points": 60
             }
           ]
         },
@@ -449,7 +449,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 110
+              "points": 100
             }
           ]
         }
@@ -542,12 +542,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70,
+              "points": 60,
               "maxCount": 1
             },
             {
               "minCount": 2,
-              "points": 80
+              "points": 70
             }
           ]
         }
@@ -778,7 +778,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75
+              "points": 65
             }
           ]
         }
@@ -812,7 +812,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 75
+              "points": 65
             }
           ]
         }
@@ -856,7 +856,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130
+              "points": 120
             }
           ]
         }
@@ -1086,7 +1086,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 85
+              "points": 80
             }
           ]
         },
@@ -1096,7 +1096,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 190
+              "points": 180
             }
           ]
         }
@@ -1611,254 +1611,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "ANRAKYR THE TRAVELLER",
-      "leader": {
-        "attachesTo": [
-          "IMMORTALS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 95
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CANOPTEK ACANTHRITES",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "3 models",
-          "models": 3,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 85
-            }
-          ]
-        },
-        {
-          "name": "6 models",
-          "models": 6,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 170
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CANOPTEK TOMB SENTINEL",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 115
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "CANOPTEK TOMB STALKER",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GAUSS PYLON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 210
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "LORD",
-      "leader": {
-        "attachesTo": [
-          "IMMORTALS",
-          "LYCHGUARD",
-          "NECRON WARRIORS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "NEMESOR ZAHNDREKH",
-      "leader": {
-        "attachesTo": [
-          "IMMORTALS",
-          "LYCHGUARD",
-          "NECRON WARRIORS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 85
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "NIGHT SHROUD",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 140
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "SENTRY PYLONS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TESSERACT ARK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 130
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "TOMB CITADEL WALLS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 180
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "VARGARD OBYRON",
-      "leader": {
-        "attachesTo": [
-          "IMMORTALS",
-          "LYCHGUARD",
-          "NECRON WARRIORS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 85
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }

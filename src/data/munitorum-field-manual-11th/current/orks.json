@@ -1,6 +1,6 @@
 {
   "faction": "ORKS",
-  "siteVersion": "v1.6",
+  "siteVersion": "v1.7",
   "detachments": [
     {
       "name": "BLITZ BRIGADE",
@@ -19,7 +19,7 @@
         },
         {
           "name": "Targetin’ Gizmos",
-          "points": 25,
+          "points": 35,
           "nonCharacterOnly": true
         }
       ]
@@ -318,7 +318,7 @@
       "enhancements": [
         {
           "name": "Kaptin’s Hat",
-          "points": 25
+          "points": 35
         },
         {
           "name": "LEADER:",
@@ -373,7 +373,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 30
+              "points": 25
             }
           ]
         }
@@ -390,12 +390,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 170,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 180
+              "points": 190
             }
           ]
         }
@@ -528,6 +528,7 @@
           "BOYZ",
           "BREAKA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -563,12 +564,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 165,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 180
+              "points": 190
             }
           ]
         }
@@ -601,6 +602,7 @@
       "leader": {
         "attachesTo": [
           "BOYZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -711,12 +713,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 120,
+              "points": 110,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 130
+              "points": 120
             }
           ]
         }
@@ -923,12 +925,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 325,
+              "points": 305,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 355
+              "points": 335
             }
           ]
         }
@@ -955,7 +957,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 80
+              "points": 90
             }
           ]
         }
@@ -1037,12 +1039,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 275,
+              "points": 285,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 315
+              "points": 325
             }
           ]
         }
@@ -1059,12 +1061,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 175,
+              "points": 185,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 195
+              "points": 205
             }
           ]
         }
@@ -1081,7 +1083,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 125
+              "points": 115
             }
           ]
         }
@@ -1171,6 +1173,7 @@
         "attachesTo": [
           "BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -1183,7 +1186,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 55
+              "points": 65
             }
           ]
         }
@@ -1252,12 +1255,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 345,
+              "points": 325,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 375
+              "points": 355
             }
           ]
         }
@@ -1295,7 +1298,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 165
+              "points": 175
             }
           ]
         }
@@ -1312,12 +1315,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 115,
+              "points": 110,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 145
+              "points": 130
             }
           ]
         },
@@ -1327,12 +1330,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 230,
+              "points": 220,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 260
+              "points": 240
             }
           ]
         }
@@ -1378,7 +1381,9 @@
         "attachesTo": [
           "BOYZ",
           "BREAKA BOYZ",
+          "BURNA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "NOBZ",
           "TANKBUSTAS"
         ]
@@ -1455,12 +1460,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 130,
+              "points": 120,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 160
+              "points": 150
             }
           ]
         },
@@ -1470,12 +1475,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 260,
+              "points": 240,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 290
+              "points": 270
             }
           ]
         }
@@ -1514,7 +1519,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 70
+              "points": 65
             }
           ]
         },
@@ -1524,7 +1529,7 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 140
+              "points": 130
             }
           ]
         }
@@ -1541,12 +1546,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 160,
+              "points": 170,
               "maxCount": 2
             },
             {
               "minCount": 3,
-              "points": 170
+              "points": 180
             }
           ]
         }
@@ -1563,12 +1568,12 @@
           "tiers": [
             {
               "minCount": 1,
-              "points": 60,
+              "points": 70,
               "maxCount": 3
             },
             {
               "minCount": 4,
-              "points": 70
+              "points": 80
             }
           ]
         }
@@ -1785,282 +1790,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "BIG TRAKK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "BOSS ZAGSTRUK",
-      "leader": {
-        "attachesTo": [
-          "STORMBOYZ"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 90
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "BURNA BOYZ",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 120
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GROT MEGA-TANK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "GROT TANKS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "4 models",
-          "models": 4,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 155
-            }
-          ]
-        },
-        {
-          "name": "8 models",
-          "models": 8,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 310
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KAPTIN BADRUKK",
-      "leader": {
-        "attachesTo": [
-          "FLASH GITZ"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "KILL TANK",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 300
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "LIFTA WAGON",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 135
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "LOOTAS",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "5 models",
-          "models": 5,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 50,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 60
-            }
-          ]
-        },
-        {
-          "name": "10 models",
-          "models": 10,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 100,
-              "maxCount": 2
-            },
-            {
-              "minCount": 3,
-              "points": 110
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MAD DOK GROTSNIK",
-      "leader": {
-        "attachesTo": [
-          "BOYZ",
-          "BURNA BOYZ",
-          "LOOTAS",
-          "NOBZ",
-          "TANKBUSTAS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 65
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "MEKBOY WORKSHOP",
-      "leader": null,
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 80
-            }
-          ]
-        }
-      ],
-      "legends": true
-    },
-    {
-      "name": "WARBOSS ON WARBIKE",
-      "leader": {
-        "attachesTo": [
-          "WARBIKERS"
-        ]
-      },
-      "support": null,
-      "sizes": [
-        {
-          "name": "1 model",
-          "models": 1,
-          "tiers": [
-            {
-              "minCount": 1,
-              "points": 75
-            }
-          ]
-        }
-      ],
-      "legends": true
     }
   ]
 }
